@@ -88,5 +88,14 @@
   "l1": "Why does time feel like it speeds up as you get older?",
   "l2": "Routine days leave almost no new memories. So looking back, the years shrink.",
   "icon": "<path d='M140 30 H270 M140 250 H270'/><path d='M150 30 C150 110 260 110 260 140 C260 170 150 170 150 250 M260 30 C260 110 150 110 150 140 C150 170 260 170 260 250'/><path d='M180 230 Q205 195 230 230 Z' fill='#5ad1ff'/><g class='sand'><path d='M205 150 v20 M205 180 v14'/></g><path d='M300 70 l30 -20 M310 110 l36 0 M300 150 l30 20' stroke='#ff5c7a'/>"
+ },
+ {
+  "slug": "11-contagious-yawn",
+  "kicker": "Contagious yawning",
+  "head": "Why do you <em>yawn</em> when others yawn?",
+  "tease": "It's social wiring.",
+  "l1": "Why do you yawn when someone else yawns?",
+  "l2": "It's not tiredness. It might be your brain syncing with the people around you.",
+  "icon": "<circle cx='130' cy='140' r='70'/><ellipse class='m1' cx='130' cy='170' rx='22' ry='28'/><path d='M100 115 h18 M142 115 h18'/><circle cx='290' cy='140' r='70' stroke='#E07A5F'/><ellipse class='m2' cx='290' cy='170' rx='22' ry='28' stroke='#E07A5F'/><path d='M260 115 h18 M302 115 h18' stroke='#E07A5F'/><path class='arc' d='M190 60 q20 -20 40 0' stroke='#7dffb2'/>"
  }
 ]
