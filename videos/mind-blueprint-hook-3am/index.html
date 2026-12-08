@@ -32,8 +32,14 @@
       .cap { position: absolute; left: 120px; width: 660px; top: 1130px; text-align: center; font-weight: 800; font-size: 50px; line-height: 1.15;
         color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,0.9); }
       /* s1 clock */
-      #clock { top: 430px; font-family: var(--font-mono); font-weight: 700; font-size: 190px; color: var(--line); text-shadow: 0 0 40px rgba(90,209,255,0.55); }
-      #hookq { top: 700px; }
+      #clock { top: 575px; font-family: var(--font-mono); font-weight: 700; font-size: 120px; color: var(--line); text-shadow: 0 0 40px rgba(90,209,255,0.55); }
+      #hookq { top: 730px; font-size: 80px; }
+      #bedroom { position: absolute; left: 120px; top: 290px; width: 660px; height: 280px; }
+      #shield { position: absolute; left: 330px; top: 300px; width: 240px; height: 280px; }
+      #sky { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      #waves { position: absolute; left: 140px; top: 990px; width: 620px; height: 90px; }
+      #wm { position: absolute; left: 790px; top: 300px; width: 84px; height: 84px; }
+      #logoBig { position: absolute; left: 330px; top: 330px; width: 340px; height: 340px; }
       #moon { position: absolute; left: 600px; top: 300px; width: 120px; height: 120px; border-radius: 50%; box-shadow: -26px 10px 0 0 #dfe9ff; }
       /* s2 memory card */
       #brain2 { position: absolute; left: 200px; top: 330px; width: 500px; }
@@ -41,10 +47,10 @@
       #memcard .kicker { color: var(--hot); }
       #cringe { font-size: 60px; font-weight: 800; margin-top: 12px; }
       /* s3 */
-      #s3a { top: 520px; }
+      #s3a { top: 610px; }
       #torture { position: relative; display: inline-block; color: var(--hot); }
       #strike { position: absolute; left: -10px; right: -10px; top: 52%; height: 12px; background: var(--ink); transform-origin: left center; }
-      #s3b { top: 820px; color: var(--calm); }
+      #s3b { top: 905px; color: var(--calm); }
       /* s4 diagram */
       .node { position: absolute; left: 150px; width: 620px; padding: 26px; border: 3px solid var(--line); border-radius: 20px; text-align: center; background: rgba(7,18,38,0.85); }
       .node .t { font-weight: 800; font-size: 58px; }
@@ -60,7 +66,7 @@
       #f1 { left: 150px; top: 900px; } #f2 { left: 330px; top: 990px; } #f3 { left: 520px; top: 760px; }
       /* s6 */
       #s6k { top: 320px; }
-      #nameit { top: 380px; color: var(--calm); font-size: 150px; }
+      #nameit { top: 380px; color: var(--calm); font-size: 124px; }
       #bubble { top: 600px; left: 140px; width: 630px; padding: 30px; border-radius: 28px; border: 4px solid var(--calm); font-size: 50px; font-weight: 700; font-style: italic; line-height: 1.2; }
       #meterbox { position: absolute; left: 160px; top: 880px; width: 600px; }
       #meterlbl { font-family: var(--font-mono); font-size: 28px; color: var(--dim); margin-bottom: 14px; text-align: left; }
@@ -75,16 +81,27 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="36.3" data-width="1080" data-height="1920">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="34.83" data-width="1080" data-height="1920">
       <div id="vignette"></div>
 
-      <div id="s1" class="clip scene" data-start="0" data-duration="2.92" data-track-index="1" data-track-kind="graphics">
-        <div id="moon"></div>
+      <div id="s1" class="clip scene" data-start="0" data-duration="2.77" data-track-index="1" data-track-kind="graphics">
+        <svg id="bedroom" viewBox="0 0 660 280" fill="none" stroke="#5ad1ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="400" y="10" width="200" height="160" rx="10"/><path d="M500 10 V170 M400 90 H600"/>
+          <circle id="winmoon" cx="560" cy="50" r="22" fill="#dfe9ff" stroke="none"/><circle cx="550" cy="44" r="20" fill="#071226" stroke="none"/>
+          <g id="ws1" class="twk" transform="translate(430 40) scale(0.8)"><path d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z" fill="#dfe9ff"/></g><g id="ws2" class="twk" transform="translate(470 130) scale(0.6)"><path d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z" fill="#dfe9ff"/></g><g id="ws3" class="twk" transform="translate(570 130) scale(0.7)"><path d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z" fill="#dfe9ff"/></g>
+          <path d="M40 250 V170 M40 200 H360 V250 M40 230 H360"/>
+          <rect x="52" y="166" width="70" height="34" rx="14"/>
+          <path d="M120 200 C150 165 200 160 250 172 C300 160 340 170 358 200"/>
+          <circle cx="98" cy="150" r="22"/>
+          <text id="z1" x="140" y="140" fill="#8aa3c7" stroke="none" font-family="Space Mono" font-size="34">z</text>
+          <text id="z2" x="172" y="114" fill="#8aa3c7" stroke="none" font-family="Space Mono" font-size="44">z</text>
+          <text id="z3" x="208" y="86" fill="#8aa3c7" stroke="none" font-family="Space Mono" font-size="54">z</text>
+        </svg>
         <div id="clock" class="center">3:00</div>
         <div id="hookq" class="center big">Why does your brain replay <span style="color:var(--hot)">that</span> moment?</div>
       </div>
 
-      <div id="s2" class="clip scene" data-start="2.92" data-duration="4.61" data-track-index="1" data-track-kind="graphics">
+      <div id="s2" class="clip scene" data-start="2.77" data-duration="4.46" data-track-index="1" data-track-kind="graphics">
         <svg id="brain2" viewBox="0 0 200 160" fill="none" stroke="#5ad1ff" stroke-width="4" stroke-linecap="round">
           <path id="brainpath" d="M100 20 C70 5 35 20 35 50 C15 58 12 92 32 104 C30 130 60 145 82 134 C92 148 112 148 118 134 C140 146 170 130 166 104 C188 92 184 58 164 50 C164 20 130 5 100 20 Z M100 20 L100 140 M60 55 C75 60 80 75 70 88 M140 55 C125 60 120 75 130 88"/>
           <circle id="hotspot" cx="128" cy="96" r="12" fill="#ff5c7a" stroke="none"/>
@@ -92,114 +109,128 @@
         <div id="memcard" class="center"><div class="kicker">Memory replay · 2017</div><div id="cringe">Waiter: "Enjoy your meal."<br/>You: "You too!"</div></div>
       </div>
 
-      <div id="s3" class="clip scene" data-start="7.53" data-duration="2.61" data-track-index="1" data-track-kind="graphics">
+      <div id="s3" class="clip scene" data-start="7.23" data-duration="2.52" data-track-index="1" data-track-kind="graphics">
+        <svg id="shield" viewBox="0 0 240 280" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M120 12 L218 50 V130 C218 196 172 244 120 268 C68 244 22 196 22 130 V50 Z" stroke="#7dffb2" stroke-width="8" fill="rgba(125,255,178,0.08)"/>
+          <g stroke="#5ad1ff" stroke-width="6"><path d="M120 92 C104 82 82 90 81 108 C69 112 67 132 77 140 C76 157 93 166 108 160 C112 169 128 169 132 160 C147 166 164 157 163 140 C173 132 171 112 159 108 C158 90 136 82 120 92 Z M120 92 V166"/></g>
+        </svg>
         <div id="s3a" class="center big">It's not trying to <span id="torture">torture<span id="strike"></span></span> you.</div>
         <div id="s3b" class="center mid">It's trying to protect you.</div>
       </div>
 
-      <div id="s4" class="clip scene" data-start="10.14" data-duration="7.19" data-track-index="1" data-track-kind="graphics">
+      <div id="s4" class="clip scene" data-start="9.75" data-duration="6.9" data-track-index="1" data-track-kind="graphics">
         <div id="n1" class="node"><div class="kicker">Embarrassment</div><div class="t">= social threat</div></div>
         <div id="arrow"></div><div id="arrowhead"></div>
         <div id="n2" class="node"><div class="kicker" style="color:var(--hot)">Emotional memory</div><div class="t">stored stronger</div></div>
         <div id="memrow"><div class="mem">lunch</div><div id="memStrong" class="mem">THAT moment</div><div class="mem">commute</div></div>
       </div>
 
-      <div id="s5" class="clip scene" data-start="17.33" data-duration="4.89" data-track-index="1" data-track-kind="graphics">
+      <div id="s5" class="clip scene" data-start="16.65" data-duration="4.5" data-track-index="1" data-track-kind="graphics">
+        <svg id="sky" viewBox="0 0 1080 1920"><g id="st1" class="twk2" transform="translate(160 330) scale(1.4)"><path d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z" fill="#dfe9ff"/></g><g id="st2" class="twk2" transform="translate(760 360) scale(1.1)"><path d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z" fill="#dfe9ff"/></g><g id="st3" class="twk2" transform="translate(260 560) scale(0.9)"><path d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z" fill="#dfe9ff"/></g><g id="st4" class="twk2" transform="translate(700 620) scale(1.5)"><path d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z" fill="#dfe9ff"/></g><g id="st5" class="twk2" transform="translate(180 800) scale(1.0)"><path d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z" fill="#dfe9ff"/></g><g id="st6" class="twk2" transform="translate(760 860) scale(0.8)"><path d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z" fill="#dfe9ff"/></g><g id="st7" class="twk2" transform="translate(470 700) scale(0.7)"><path d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z" fill="#dfe9ff"/></g><g id="st8" class="twk2" transform="translate(330 450) scale(0.6)"><path d="M0 -9 L2.6 -2.6 L9 0 L2.6 2.6 L0 9 L-2.6 2.6 L-9 0 L-2.6 -2.6 Z" fill="#dfe9ff"/></g></svg>
         <div id="s5t" class="center mid">Quiet night.<br/>Nothing else to focus on.</div>
         <div id="f1" class="float">2017</div><div id="f2" class="float">"you too!"</div><div id="f3" class="float">that email</div>
       </div>
 
-      <div id="s6" class="clip scene" data-start="22.22" data-duration="9.0" data-track-index="1" data-track-kind="graphics">
+      <div id="s6" class="clip scene" data-start="21.15" data-duration="8.81" data-track-index="1" data-track-kind="graphics">
         <div id="s6k" class="center kicker">Try this next time</div>
         <div id="nameit" class="center big">Name it.</div>
         <div id="bubble" class="center">"That's just my brain flagging a threat."</div>
+        <svg id="waves" data-layout-allow-overflow viewBox="0 0 620 90" fill="none" stroke="#7dffb2" stroke-width="5" stroke-linecap="round"><path id="wave1" d="M-200 30 Q-155 5 -110 30 T-20 30 T70 30 T160 30 T250 30 T340 30 T430 30 T520 30 T610 30 T700 30 T790 30"/><path id="wave2" d="M-200 65 Q-155 40 -110 65 T-20 65 T70 65 T160 65 T250 65 T340 65 T430 65 T520 65 T610 65 T700 65 T790 65" stroke-opacity="0.5"/></svg>
         <div id="meterbox"><div id="meterlbl">STING</div><div id="meter"><div id="meterfill"></div></div></div>
       </div>
 
-      <div id="s7" class="clip scene" data-start="31.22" data-duration="5.08" data-track-index="1" data-track-kind="graphics">
-        <div id="logoGrid"></div><div id="logoM">M</div>
+      <div id="s7" class="clip scene" data-start="29.96" data-duration="4.87" data-track-index="1" data-track-kind="graphics">
+        <img id="logoBig" src="assets/logo.svg" alt="The Mind Blueprint logo"/>
         <div id="brand" class="center big">The Mind Blueprint</div>
         <div id="tag" class="center kicker">Bit by bit</div>
         <div id="follow">Follow</div>
       </div>
 
+      <img id="wm" class="clip" src="assets/logo.svg" alt="" data-start="0" data-duration="29.96" data-track-index="2"/>
+
       <div id="captions" data-track-kind="captions">
-      <div id="cap0" class="clip cap" data-start="0.3" data-duration="0.85" data-track-index="3">It's 3 a.m.</div>
-      <div id="cap1" class="clip cap" data-start="1.15" data-duration="1.63" data-track-index="3">You're almost asleep.</div>
-      <div id="cap2" class="clip cap" data-start="3.07" data-duration="1.2" data-track-index="3">And then your brain</div>
-      <div id="cap3" class="clip cap" data-start="4.27" data-duration="0.57" data-track-index="3">plays it.</div>
-      <div id="cap4" class="clip cap" data-start="4.84" data-duration="1.58" data-track-index="3">That embarrassing moment.</div>
-      <div id="cap5" class="clip cap" data-start="6.43" data-duration="0.95" data-track-index="3">From years ago.</div>
-      <div id="cap6" class="clip cap" data-start="7.68" data-duration="1.39" data-track-index="3">Your brain isn't trying</div>
-      <div id="cap7" class="clip cap" data-start="9.07" data-duration="0.91" data-track-index="3">to torture you.</div>
-      <div id="cap8" class="clip cap" data-start="10.29" data-duration="1.79" data-track-index="3">Embarrassment feels like a</div>
-      <div id="cap9" class="clip cap" data-start="12.08" data-duration="0.96" data-track-index="3">social threat.</div>
-      <div id="cap10" class="clip cap" data-start="13.05" data-duration="1.79" data-track-index="3">And emotional memories get</div>
-      <div id="cap11" class="clip cap" data-start="14.84" data-duration="2.0" data-track-index="3">stored stronger than ordinary</div>
-      <div id="cap12" class="clip cap" data-start="16.84" data-duration="0.34" data-track-index="3">ones.</div>
-      <div id="cap13" class="clip cap" data-start="17.48" data-duration="0.96" data-track-index="3">In the quiet of</div>
-      <div id="cap14" class="clip cap" data-start="18.44" data-duration="0.64" data-track-index="3">the night,</div>
-      <div id="cap15" class="clip cap" data-start="19.07" data-duration="1.27" data-track-index="3">with nothing else to</div>
-      <div id="cap16" class="clip cap" data-start="20.35" data-duration="0.57" data-track-index="3">focus on,</div>
-      <div id="cap17" class="clip cap" data-start="20.92" data-duration="1.15" data-track-index="3">they come back up.</div>
-      <div id="cap18" class="clip cap" data-start="22.37" data-duration="0.67" data-track-index="3">Next time,</div>
-      <div id="cap19" class="clip cap" data-start="23.04" data-duration="0.94" data-track-index="3">try naming it.</div>
-      <div id="cap20" class="clip cap" data-start="23.99" data-duration="1.35" data-track-index="3">That's just my brain</div>
-      <div id="cap21" class="clip cap" data-start="25.34" data-duration="1.21" data-track-index="3">flagging a threat.</div>
-      <div id="cap22" class="clip cap" data-start="26.55" data-duration="1.89" data-track-index="3">Research suggests labeling a</div>
-      <div id="cap23" class="clip cap" data-start="28.44" data-duration="1.42" data-track-index="3">feeling can take some</div>
-      <div id="cap24" class="clip cap" data-start="29.86" data-duration="1.21" data-track-index="3">of its sting away.</div>
-      <div id="cap25" class="clip cap" data-start="31.37" data-duration="1.84" data-track-index="3">Follow The Mind Blueprint.</div>
-      <div id="cap26" class="clip cap" data-start="33.21" data-duration="1.41" data-track-index="3">How your mind works,</div>
-      <div id="cap27" class="clip cap" data-start="34.62" data-duration="0.78" data-track-index="3">bit by bit.</div>
+      <div id="cap0" class="clip cap" data-start="0.3" data-duration="0.8" data-track-index="3">It's 3 a.m.</div>
+      <div id="cap1" class="clip cap" data-start="1.1" data-duration="1.53" data-track-index="3">You're almost asleep.</div>
+      <div id="cap2" class="clip cap" data-start="2.92" data-duration="1.16" data-track-index="3">And then your brain</div>
+      <div id="cap3" class="clip cap" data-start="4.08" data-duration="0.55" data-track-index="3">plays it.</div>
+      <div id="cap4" class="clip cap" data-start="4.63" data-duration="1.53" data-track-index="3">That embarrassing moment.</div>
+      <div id="cap5" class="clip cap" data-start="6.16" data-duration="0.92" data-track-index="3">From years ago.</div>
+      <div id="cap6" class="clip cap" data-start="7.38" data-duration="1.34" data-track-index="3">Your brain isn't trying</div>
+      <div id="cap7" class="clip cap" data-start="8.72" data-duration="0.88" data-track-index="3">to torture you.</div>
+      <div id="cap8" class="clip cap" data-start="9.9" data-duration="1.71" data-track-index="3">Embarrassment feels like a</div>
+      <div id="cap9" class="clip cap" data-start="11.61" data-duration="0.92" data-track-index="3">social threat.</div>
+      <div id="cap10" class="clip cap" data-start="12.54" data-duration="1.71" data-track-index="3">And emotional memories get</div>
+      <div id="cap11" class="clip cap" data-start="14.25" data-duration="1.91" data-track-index="3">stored stronger than ordinary</div>
+      <div id="cap12" class="clip cap" data-start="16.16" data-duration="0.33" data-track-index="3">ones.</div>
+      <div id="cap13" class="clip cap" data-start="16.8" data-duration="0.88" data-track-index="3">In the quiet of</div>
+      <div id="cap14" class="clip cap" data-start="17.68" data-duration="0.58" data-track-index="3">the night,</div>
+      <div id="cap15" class="clip cap" data-start="18.26" data-duration="1.17" data-track-index="3">with nothing else to</div>
+      <div id="cap16" class="clip cap" data-start="19.43" data-duration="0.53" data-track-index="3">focus on,</div>
+      <div id="cap17" class="clip cap" data-start="19.95" data-duration="1.05" data-track-index="3">they come back up.</div>
+      <div id="cap18" class="clip cap" data-start="21.3" data-duration="0.66" data-track-index="3">Next time,</div>
+      <div id="cap19" class="clip cap" data-start="21.96" data-duration="0.92" data-track-index="3">try naming it.</div>
+      <div id="cap20" class="clip cap" data-start="22.88" data-duration="1.32" data-track-index="3">That's just my brain</div>
+      <div id="cap21" class="clip cap" data-start="24.2" data-duration="1.19" data-track-index="3">flagging a threat.</div>
+      <div id="cap22" class="clip cap" data-start="25.39" data-duration="1.85" data-track-index="3">Research suggests labeling a</div>
+      <div id="cap23" class="clip cap" data-start="27.24" data-duration="1.39" data-track-index="3">feeling can take some</div>
+      <div id="cap24" class="clip cap" data-start="28.62" data-duration="1.19" data-track-index="3">of its sting away.</div>
+      <div id="cap25" class="clip cap" data-start="30.11" data-duration="1.74" data-track-index="3">Follow The Mind Blueprint.</div>
+      <div id="cap26" class="clip cap" data-start="31.85" data-duration="1.34" data-track-index="3">How your mind works,</div>
+      <div id="cap27" class="clip cap" data-start="33.19" data-duration="0.74" data-track-index="3">bit by bit.</div>
       </div>
     </div>
-    <audio id="vo_l1" class="clip" src="assets/voice/l1.wav" data-start="0.3" data-duration="2.48" data-track-index="4"></audio>
-    <audio id="vo_l2" class="clip" src="assets/voice/l2.wav" data-start="3.07" data-duration="4.31" data-track-index="4"></audio>
-    <audio id="vo_l3" class="clip" src="assets/voice/l3.wav" data-start="7.68" data-duration="2.3" data-track-index="4"></audio>
-    <audio id="vo_l4" class="clip" src="assets/voice/l4.wav" data-start="10.29" data-duration="6.89" data-track-index="4"></audio>
-    <audio id="vo_l5" class="clip" src="assets/voice/l5.wav" data-start="17.48" data-duration="4.59" data-track-index="4"></audio>
-    <audio id="vo_l6" class="clip" src="assets/voice/l6.wav" data-start="22.37" data-duration="8.7" data-track-index="4"></audio>
-    <audio id="vo_l7" class="clip" src="assets/voice/l7.wav" data-start="31.37" data-duration="4.03" data-track-index="4"></audio>
+    <audio id="vo_l1" class="clip" src="assets/voice/l1.wav" data-start="0.3" data-duration="2.33" data-track-index="4"></audio>
+    <audio id="vo_l2" class="clip" src="assets/voice/l2.wav" data-start="2.92" data-duration="4.16" data-track-index="4"></audio>
+    <audio id="vo_l3" class="clip" src="assets/voice/l3.wav" data-start="7.38" data-duration="2.22" data-track-index="4"></audio>
+    <audio id="vo_l4" class="clip" src="assets/voice/l4.wav" data-start="9.9" data-duration="6.59" data-track-index="4"></audio>
+    <audio id="vo_l5" class="clip" src="assets/voice/l5.wav" data-start="16.8" data-duration="4.2" data-track-index="4"></audio>
+    <audio id="vo_l6" class="clip" src="assets/voice/l6.wav" data-start="21.3" data-duration="8.51" data-track-index="4"></audio>
+    <audio id="vo_l7" class="clip" src="assets/voice/l7.wav" data-start="30.11" data-duration="3.82" data-track-index="4"></audio>
+    <audio id="music" class="clip" src="assets/music_dreamy_pad.wav" data-start="0" data-duration="34.83" data-track-index="5" data-volume="0.32" data-fade-in="1" data-fade-out="2"></audio>
     <script>
       const tl = gsap.timeline({ paused: true });
       // s1: hook already on screen at frame 0; clock ticks, gentle push
       tl.fromTo("#clock", { scale: 1.08 }, { scale: 1, duration: 2.6, ease: "power2.out" }, 0);
       tl.fromTo("#hookq", { y: 0 }, { y: -16, duration: 2.8, ease: "sine.inOut" }, 0);
-      tl.fromTo("#moon", { opacity: 0.5 }, { opacity: 1, duration: 2, ease: "sine.inOut" }, 0.2);
+      tl.fromTo(["#z1","#z2","#z3"], { opacity: 0, y: 10 }, { opacity: 1, y: -10, duration: 0.8, stagger: 0.35, ease: "sine.out" }, 0.2);
+      tl.fromTo(".twk", { opacity: 0.3 }, { opacity: 1, duration: 0.7, stagger: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0);
+      tl.fromTo("#bedroom", { y: 0 }, { y: -8, duration: 2.8, ease: "sine.inOut" }, 0);
+      tl.fromTo("#shield", { opacity: 0, scale: 0.6, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, 7.680000000000001);
+      tl.fromTo(".twk2", { opacity: 0.15 }, { opacity: 1, duration: 0.9, stagger: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut" }, 16.65);
+      tl.fromTo(["#wave1","#wave2"], { x: 0 }, { x: 180, duration: 8, ease: "none" }, 21.15);
+      tl.fromTo("#wm", { opacity: 0 }, { opacity: 0.9, duration: 0.6 }, 0.4);
       // s2: brain draws, hotspot pulses, memory card slams in with shake
-      tl.fromTo("#brain2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 2.92);
-      tl.fromTo("#hotspot", { scale: 0.4, transformOrigin: "50% 50%" }, { scale: 1.6, duration: 0.6, ease: "power2.out", yoyo: true, repeat: 3 }, 3.32);
-      tl.fromTo("#memcard", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 4.02);
-      tl.to("#memcard", { x: 14, duration: 0.06, yoyo: true, repeat: 7, ease: "none" }, 4.42);
+      tl.fromTo("#brain2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 2.77);
+      tl.fromTo("#hotspot", { scale: 0.4, transformOrigin: "50% 50%" }, { scale: 1.6, duration: 0.6, ease: "power2.out", yoyo: true, repeat: 3 }, 3.17);
+      tl.fromTo("#memcard", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 3.87);
+      tl.to("#memcard", { x: 14, duration: 0.06, yoyo: true, repeat: 7, ease: "none" }, 4.27);
       // s3: strike through "torture", then calm line
-      tl.fromTo("#s3a", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 7.53);
-      tl.fromTo("#strike", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.inOut" }, 8.030000000000001);
-      tl.fromTo("#s3b", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 8.08);
+      tl.fromTo("#s3a", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 7.23);
+      tl.fromTo("#strike", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.inOut" }, 7.73);
+      tl.fromTo("#s3b", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 7.78);
       // s4: diagram builds
-      tl.fromTo("#n1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 10.24);
-      tl.fromTo("#arrow", { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: "power2.inOut" }, 12.14);
-      tl.fromTo("#arrowhead", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 12.540000000000001);
-      tl.fromTo("#n2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 12.74);
-      tl.fromTo("#memrow", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 13.74);
-      tl.fromTo("#memStrong", { scale: 1 }, { scale: 1.18, duration: 0.5, ease: "back.out(3)" }, 14.540000000000001);
+      tl.fromTo("#n1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 9.85);
+      tl.fromTo("#arrow", { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: "power2.inOut" }, 11.75);
+      tl.fromTo("#arrowhead", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 12.15);
+      tl.fromTo("#n2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 12.35);
+      tl.fromTo("#memrow", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 13.35);
+      tl.fromTo("#memStrong", { scale: 1 }, { scale: 1.18, duration: 0.5, ease: "back.out(3)" }, 14.15);
       // s5: memories drift up out of the dark
-      tl.fromTo("#s5t", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 17.33);
-      tl.fromTo("#f1", { opacity: 0, y: 120 }, { opacity: 1, y: -140, duration: 3.6, ease: "sine.out" }, 18.13);
-      tl.fromTo("#f2", { opacity: 0, y: 140 }, { opacity: 1, y: -180, duration: 3.4, ease: "sine.out" }, 18.63);
-      tl.fromTo("#f3", { opacity: 0, y: 120 }, { opacity: 1, y: -120, duration: 3.0, ease: "sine.out" }, 19.13);
+      tl.fromTo("#s5t", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 16.65);
+      tl.fromTo("#f1", { opacity: 0, y: 120 }, { opacity: 1, y: -140, duration: 3.6, ease: "sine.out" }, 17.45);
+      tl.fromTo("#f2", { opacity: 0, y: 140 }, { opacity: 1, y: -180, duration: 3.4, ease: "sine.out" }, 17.95);
+      tl.fromTo("#f3", { opacity: 0, y: 120 }, { opacity: 1, y: -120, duration: 3.0, ease: "sine.out" }, 18.45);
       // s6: name it, then the sting meter drains
-      tl.fromTo("#nameit", { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "power3.out" }, 22.32);
-      tl.fromTo("#s6k", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 22.22);
-      tl.fromTo("#bubble", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 23.22);
-      tl.fromTo("#meterbox", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 25.82);
-      tl.fromTo("#meterfill", { scaleX: 1 }, { scaleX: 0.35, duration: 2.2, ease: "power2.inOut" }, 26.82);
+      tl.fromTo("#nameit", { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 0.4, ease: "power3.out" }, 21.25);
+      tl.fromTo("#s6k", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 21.15);
+      tl.fromTo("#bubble", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 22.15);
+      tl.fromTo("#meterbox", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 24.75);
+      tl.fromTo("#meterfill", { scaleX: 1 }, { scaleX: 0.35, duration: 2.2, ease: "power2.inOut" }, 25.75);
       // s7: brand lockup
-      tl.fromTo("#logoGrid", { opacity: 0, rotation: -12, scale: 0.8 }, { opacity: 1, rotation: 0, scale: 1, duration: 0.5, ease: "back.out(2)" }, 31.22);
-      tl.fromTo("#logoM", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 31.52);
-      tl.fromTo("#brand", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 31.619999999999997);
-      tl.fromTo("#tag", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 32.12);
-      tl.fromTo("#follow", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 32.82);
+      tl.fromTo("#logoBig", { opacity: 0, rotation: -12, scale: 0.8 }, { opacity: 1, rotation: 0, scale: 1, duration: 0.5, ease: "back.out(2)" }, 29.96);
+      tl.fromTo("#brand", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 30.36);
+      tl.fromTo("#tag", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 30.86);
+      tl.fromTo("#follow", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 31.560000000000002);
       window.__timelines["main"] = tl;
       tl.seek(0);
     </script>

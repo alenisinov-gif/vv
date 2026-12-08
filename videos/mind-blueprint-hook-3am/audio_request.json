@@ -1,14 +1,37 @@
 {
-  "voice": "am_michael",
-  "speed": 1.0,
+  "voice": "af_heart",
+  "speed": 0.9,
   "lines": [
-    {"id": "l1", "text": "It's 3 a.m. You're almost asleep."},
-    {"id": "l2", "text": "And then your brain plays it. That embarrassing moment. From years ago."},
-    {"id": "l3", "text": "Your brain isn't trying to torture you."},
-    {"id": "l4", "text": "Embarrassment feels like a social threat. And emotional memories get stored stronger than ordinary ones."},
-    {"id": "l5", "text": "In the quiet of the night, with nothing else to focus on, they come back up."},
-    {"id": "l6", "text": "Next time, try naming it. That's just my brain flagging a threat. Research suggests labeling a feeling can take some of its sting away."},
-    {"id": "l7", "text": "Follow The Mind Blueprint. How your mind works, bit by bit."}
+    {
+      "id": "l1",
+      "text": "It's 3 a.m. You're almost asleep."
+    },
+    {
+      "id": "l2",
+      "text": "And then your brain plays it. That embarrassing moment. From years ago."
+    },
+    {
+      "id": "l3",
+      "text": "Your brain isn't trying to torture you."
+    },
+    {
+      "id": "l4",
+      "text": "Embarrassment feels like a social threat. And emotional memories get stored stronger than ordinary ones."
+    },
+    {
+      "id": "l5",
+      "text": "In the quiet of the night, with nothing else to focus on, they come back up."
+    },
+    {
+      "id": "l6",
+      "text": "Next time, try naming it. That's just my brain flagging a threat. Research suggests labeling a feeling can take some of its sting away."
+    },
+    {
+      "id": "l7",
+      "text": "Follow The Mind Blueprint. How your mind works, bit by bit."
+    }
   ],
-  "bgm": {"mode": "none"}
+  "bgm": {
+    "mode": "none"
+  }
 }
