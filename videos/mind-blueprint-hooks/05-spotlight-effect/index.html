@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root { --ground:#071226; --grid:rgba(90,209,255,0.10); --line:#5ad1ff; --ink:#f4f8ff; --dim:#8aa3c7; --hot:#ff5c7a; --calm:#7dffb2;
+        --font-display:"Montserrat", sans-serif; --font-mono:"Space Mono", monospace; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:var(--ground); }
+      #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:var(--font-display); color:var(--ink); background-color:var(--ground);
+        background-image:linear-gradient(var(--grid) 2px, transparent 2px), linear-gradient(90deg, var(--grid) 2px, transparent 2px),
+          linear-gradient(rgba(90,209,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(90,209,255,0.04) 1px, transparent 1px);
+        background-size:120px 120px, 120px 120px, 24px 24px, 24px 24px; }
+      #vignette { position:absolute; inset:0; background:radial-gradient(ellipse at 47% 40%, transparent 35%, rgba(3,8,18,0.85) 100%); }
+      .scene { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+      .center { position:absolute; left:120px; width:660px; text-align:center; }
+      #icon { position:absolute; left:245px; top:300px; width:410px; height:280px; }
+      #kicker { top:610px; font-family:var(--font-mono); font-size:34px; letter-spacing:0.12em; color:var(--line); text-transform:uppercase; }
+      #head { top:680px; font-weight:900; font-size:84px; line-height:1.02; letter-spacing:-0.02em; }
+      #head em { font-style:normal; color:var(--hot); }
+      #tease { top:720px; font-weight:900; font-size:96px; line-height:1.02; color:var(--calm); }
+      .cap { position:absolute; left:120px; width:660px; top:1130px; text-align:center; font-weight:800; font-size:50px; line-height:1.15; color:#fff; text-shadow:0 4px 18px rgba(0,0,0,0.9); }
+      #wm { position:absolute; left:790px; top:300px; width:84px; height:84px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="7.72" data-width="1080" data-height="1920">
+      <div id="vignette"></div>
+      <div id="base" class="clip scene" data-start="0" data-duration="7.72" data-track-index="1">
+        <svg id="icon" viewBox="0 0 410 280" fill="none" stroke="#5ad1ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path class='beamL' d='M140 30 L270 30 L330 250 L80 250 Z' fill='rgba(255,236,150,0.10)' stroke='#ffe896'/><circle cx='205' cy='150' r='26'/><path d='M165 250 q40 -70 80 0'/><circle class='p' cx='60' cy='230' r='14' stroke='#8aa3c7'/><circle class='p' cx='350' cy='230' r='14' stroke='#8aa3c7'/></svg>
+        <div id="kicker" class="center">The spotlight effect</div>
+      </div>
+      <div id="sA" class="clip scene" data-start="0" data-duration="2.43" data-track-index="2">
+        <div id="head" class="center">You think <em>everyone</em> noticed your mistake</div>
+      </div>
+      <div id="sB" class="clip scene" data-start="2.43" data-duration="5.29" data-track-index="2">
+        <div id="tease" class="center">They didn't.</div>
+      </div>
+      <img id="wm" class="clip" src="assets/logo.svg" alt="" data-start="0" data-duration="7.72" data-track-index="5"/>
+      <div id="captions">
+        <div id="cap0" class="clip cap" data-start="0.25" data-duration="1.35" data-track-index="3">You think everyone noticed</div>
+        <div id="cap1" class="clip cap" data-start="1.6" data-duration="0.68" data-track-index="3">your mistake.</div>
+        <div id="cap2" class="clip cap" data-start="2.53" data-duration="0.71" data-track-index="3">They didn't.</div>
+        <div id="cap3" class="clip cap" data-start="3.24" data-duration="1.48" data-track-index="3">Psychologists have a name</div>
+        <div id="cap4" class="clip cap" data-start="4.71" data-duration="0.53" data-track-index="3">for this,</div>
+        <div id="cap5" class="clip cap" data-start="5.25" data-duration="1.53" data-track-index="3">and it changes everything.</div>
+      </div>
+    </div>
+    <audio id="vo_l1" class="clip" src="assets/voice/l1.wav" data-start="0.25" data-duration="2.03" data-track-index="4"></audio>
+    <audio id="vo_l2" class="clip" src="assets/voice/l2.wav" data-start="2.53" data-duration="4.25" data-track-index="4"></audio>
+    <audio id="music" class="clip" src="assets/music.wav" data-start="0" data-duration="7.72" data-track-index="6" data-volume="0.32" data-fade-in="0.5" data-fade-out="1"></audio>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#icon", { scale: 1.06, y: 0 }, { scale: 1, y: -10, duration: 7.72, ease: "sine.out" }, 0);
+      tl.fromTo("#icon [class]", { opacity: 0.3 }, { opacity: 1, duration: 0.45, stagger: 0.12, yoyo: true, repeat: 8, ease: "sine.inOut" }, 0);
+      tl.fromTo("#head", { scale: 1.05 }, { scale: 1, duration: 1.2, ease: "power2.out" }, 0);
+      tl.fromTo("#head em", { opacity: 0.6 }, { opacity: 1, duration: 0.3, yoyo: true, repeat: 3 }, 0.3);
+      tl.fromTo("#tease", { opacity: 0, y: 40, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, 2.43);
+      tl.fromTo("#wm", { opacity: 0 }, { opacity: 0.9, duration: 0.5 }, 0.3);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

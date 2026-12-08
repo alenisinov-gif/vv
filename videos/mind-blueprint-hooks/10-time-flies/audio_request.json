@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "Why does time feel like it speeds up as you get older?"
+    },
+    {
+      "id": "l2",
+      "text": "Routine days leave almost no new memories. So looking back, the years shrink."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}

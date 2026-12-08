@@ -1,0 +1,2 @@
+{"id":"voice_001","type":"voice","path":"assets/voice/l1.wav","source":"generated","description":"You think everyone noticed your mistake.","duration":2,"provenance":{"provider":"kokoro","prompt":"You think everyone noticed your mistake."}}
+{"id":"voice_002","type":"voice","path":"assets/voice/l2.wav","source":"generated","description":"They didn't. Psychologists have a name for this, and it changes everything.","duration":4.2,"provenance":{"provider":"kokoro","prompt":"They didn't. Psychologists have a name for this, and it changes everything."}}

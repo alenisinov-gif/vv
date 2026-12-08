@@ -1,0 +1,2 @@
+{"id":"voice_001","type":"voice","path":"assets/voice/l1.wav","source":"generated","description":"Why can't you get that song out of your head?","duration":2,"provenance":{"provider":"kokoro","prompt":"Why can't you get that song out of your head?"}}
+{"id":"voice_002","type":"voice","path":"assets/voice/l2.wav","source":"generated","description":"Your brain hates an unfinished loop. And a catchy chorus is the perfect trap.","duration":4.4,"provenance":{"provider":"kokoro","prompt":"Your brain hates an unfinished loop. And a catchy chorus is the perfect trap."}}

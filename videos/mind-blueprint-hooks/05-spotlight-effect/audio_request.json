@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "You think everyone noticed your mistake."
+    },
+    {
+      "id": "l2",
+      "text": "They didn't. Psychologists have a name for this, and it changes everything."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}
