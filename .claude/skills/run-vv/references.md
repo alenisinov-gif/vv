@@ -25,3 +25,12 @@ There are three proven styles in this repo. To make another reel, copy the close
 
 ## Analysing a new reference reel
 `mcp__vidIQ__vidiq_watch_shortform_content` with the reel URL and a motion-designer prompt (timeline, layout, palette hex values, type, text animation, SFX, transcript) costs 10 credits. Poll `vidiq_job_poll` until it completes (1–3 min). Write the findings up here as style 4.
+
+## 4. Paper metaphor: `videos/mind-blueprint-phone-lever` (33 s)
+- Reference: @minddecoded.official0 on TikTok, the account most similar to The Mind Blueprint that vidIQ account and outlier search found (faceless 2D motion-graphic psychology). Its outlier "manipulator vs overthinker" reel got 889K views, about 1,659× its median.
+- Look: dark charcoal `#1A1B22` with a dot grid, alternating with beige paper `#E2DCD5` with vertical grain. Flat paper-cut shapes with a hard drop shadow. Crimson `#D32F2F`, olive `#5D6D4E` for "you", bone `#F4EFE8`.
+- Rhythm: a new visual metaphor every ~1.5 s (16 scenes in 33 s), with a micro punch-in (scale 1.06→1) on every cut.
+- Captions: one keyword at a time, Playfair Display 700 at 96 px, centred under the art. Filler words are skipped (STOP set) and key words turn crimson.
+- Metaphors used: puppet hand on strings, notification badge climbing, slot machine, stamped title card, mystery box, radar rings around a brain, random-reward dots, heart / message / empty circle, pawn pulling a lever, lab press counter, predictable vs random bars, two-card choice. It ends on the puppet again so it loops.
+- Sound: low synthesized drone plus click, whoosh, pop, snap, ding and tick (`tools/sound.py`).
+- Generator: `tools/build.py`. Scenes are a `beats` list keyed to spoken words with `wt(line, word)`. Each scene's SVG lives in the `ART` dict, its motion in `anim()`.

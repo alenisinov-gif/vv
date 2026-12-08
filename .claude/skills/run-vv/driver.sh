@@ -54,7 +54,7 @@ PY
   snap)
     (cd "$p" && $HF snapshot --at "$3" >/dev/null 2>&1)
     D=$(ls -td "$p"/.hyperframes/artifacts/snapshots/*/ | head -1); s="$OUT/snap-$(name "$p").jpg"
-    ffmpeg -v error -y -pattern_type glob -i "$D/frame-*.png" -vf "crop=1080:1050:0:260,scale=360:350,tile=$(ls "$D"/frame-*.png | wc -l)x1" -frames:v 1 "$s" && echo "$s" ;;
+    ffmpeg -v error -y -pattern_type glob -i "$D/frame-*.png" -vf "crop=1080:1050:0:260,scale=360:350,tile=$(c=$(ls "$D"/frame-*.png | wc -l); [ $c -gt 5 ] && echo 5 || echo $c)x$(( ($(ls "$D"/frame-*.png | wc -l) + 4) / 5 ))" -frames:v 1 "$s" && echo "$s" ;;
   render)
     n=$(name "$p"); (cd "$p" && mkdir -p renders && rm -f "renders/$n.mp4" && timeout 1500 $HF render --output "renders/$n.mp4" > "$OUT/render-$n.log" 2>&1) || { tail -20 "$OUT/render-$n.log"; exit 1; }
     ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of compact "$p/renders/$n.mp4" ;;

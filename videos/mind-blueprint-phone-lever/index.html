@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#1A1B22; }
+      #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Playfair Display", serif; }
+      .scene { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+      .dark { background-color:#1A1B22; background-image:radial-gradient(rgba(244,239,232,0.07) 3px, transparent 3px); background-size:44px 44px; }
+      .paper { background-color:#E2DCD5; background-image:repeating-linear-gradient(90deg, rgba(26,27,34,0.035) 0 2px, transparent 2px 9px), radial-gradient(ellipse at 50% 40%, rgba(255,255,255,0.35), transparent 70%); }
+      .art { position:absolute; left:120px; top:340px; width:660px; height:660px; filter:drop-shadow(0 14px 0 rgba(0,0,0,0.28)); }
+      .paper .art { filter:drop-shadow(0 12px 0 rgba(26,27,34,0.16)); }
+      .cap { position:absolute; left:120px; top:1060px; width:660px; height:140px; display:flex; align-items:center; justify-content:center;
+        font-weight:700; font-size:96px; letter-spacing:-0.01em; text-align:center; }
+      #wm { position:absolute; left:808px; top:296px; width:72px; height:72px; opacity:0.85; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="33.16" data-width="1080" data-height="1920">
+      <div id="b_puppet" class="clip scene dark" data-start="0" data-duration="2.03" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><g id="p1hand" transform="translate(330 120)"><path d="M-60 -140 h120 v150 a14 14 0 0 1 -14 14 h-6 v40 a12 12 0 0 1 -24 0 v-40 h-8 v50 a12 12 0 0 1 -24 0 v-50 h-8 v44 a12 12 0 0 1 -24 0 v-44 h-4 a14 14 0 0 1 -14 -14 Z" fill="#D32F2F"/></g>
+      <g id="p1str" stroke="#D32F2F" stroke-width="4"><path d="M290 180 L270 420"/><path d="M330 190 L330 400"/><path d="M370 180 L390 420"/></g>
+      <g id="p1ph"><g transform="translate(330 520) scale(0.85)"><rect x="-80" y="-150" width="160" height="300" rx="26" fill="#F4EFE8"/><rect x="-66" y="-122" width="132" height="236" rx="10" fill="#1A1B22"/><rect x="-22" y="128" width="44" height="8" rx="4" fill="#B0B0B0"/></g></g></svg></div>
+      <div id="b_badge" class="clip scene dark" data-start="2.03" data-duration="1.06" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><g transform="translate(330 340) scale(1.25)"><rect x="-80" y="-150" width="160" height="300" rx="26" fill="#F4EFE8"/><rect x="-66" y="-122" width="132" height="236" rx="10" fill="#1A1B22"/><rect x="-22" y="128" width="44" height="8" rx="4" fill="#B0B0B0"/></g>
+      <g id="bdg" transform="translate(420 170)"><circle r="58" fill="#D32F2F"/><text id="bdgN" y="20" text-anchor="middle" font-family="Inter" font-weight="900" font-size="56" fill="#fff">1</text></g></svg></div>
+      <div id="b_slot" class="clip scene dark" data-start="3.09" data-duration="2.8" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><defs><clipPath id="win"><rect x="-62" y="210" width="124" height="190"/></clipPath></defs>
+      <rect x="70" y="120" width="460" height="400" rx="40" fill="#D32F2F"/><rect x="100" y="180" width="400" height="250" rx="20" fill="#1A1B22"/>
+      <g transform="translate(185 0)"><rect x="-62" y="210" width="124" height="190" rx="12" fill="#F4EFE8"/>
+      <g clip-path="url(#win)" data-layout-allow-overflow><g class="strip s1" data-layout-ignore><text x="0" y="280" text-anchor="middle" font-size="76">♥</text><text x="0" y="390" text-anchor="middle" font-size="76">✉</text><text x="0" y="500" text-anchor="middle" font-size="76">★</text><text x="0" y="610" text-anchor="middle" font-size="76">♥</text><text x="0" y="720" text-anchor="middle" font-size="76">✉</text><text x="0" y="830" text-anchor="middle" font-size="76">★</text><text x="0" y="940" text-anchor="middle" font-size="76">♥</text></g></g></g><g transform="translate(300 0)"><rect x="-62" y="210" width="124" height="190" rx="12" fill="#F4EFE8"/>
+      <g clip-path="url(#win)" data-layout-allow-overflow><g class="strip s2" data-layout-ignore><text x="0" y="280" text-anchor="middle" font-size="76">♥</text><text x="0" y="390" text-anchor="middle" font-size="76">✉</text><text x="0" y="500" text-anchor="middle" font-size="76">★</text><text x="0" y="610" text-anchor="middle" font-size="76">♥</text><text x="0" y="720" text-anchor="middle" font-size="76">✉</text><text x="0" y="830" text-anchor="middle" font-size="76">★</text><text x="0" y="940" text-anchor="middle" font-size="76">♥</text></g></g></g><g transform="translate(415 0)"><rect x="-62" y="210" width="124" height="190" rx="12" fill="#F4EFE8"/>
+      <g clip-path="url(#win)" data-layout-allow-overflow><g class="strip s3" data-layout-ignore><text x="0" y="280" text-anchor="middle" font-size="76">♥</text><text x="0" y="390" text-anchor="middle" font-size="76">✉</text><text x="0" y="500" text-anchor="middle" font-size="76">★</text><text x="0" y="610" text-anchor="middle" font-size="76">♥</text><text x="0" y="720" text-anchor="middle" font-size="76">✉</text><text x="0" y="830" text-anchor="middle" font-size="76">★</text><text x="0" y="940" text-anchor="middle" font-size="76">♥</text></g></g></g>
+      <rect x="130" y="530" width="340" height="40" rx="12" fill="#8E1F1F"/>
+      <g id="arm"><rect x="548" y="200" width="20" height="200" rx="10" fill="#B0B0B0"/><circle cx="558" cy="190" r="30" fill="#F4EFE8"/></g></svg></div>
+      <div id="b_title" class="clip scene paper" data-start="5.89" data-duration="2.82" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><g id="stamp"><rect x="70" y="200" width="520" height="260" rx="18" fill="none" stroke="#D32F2F" stroke-width="10"/>
+      <text x="330" y="300" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="34" letter-spacing="6" fill="#D32F2F">PSYCHOLOGY</text>
+      <text x="330" y="390" text-anchor="middle" font-family="Playfair Display" font-weight="700" font-size="62" fill="#1A1B22">Variable rewards</text></g></svg></div>
+      <div id="b_box" class="clip scene dark" data-start="8.71" data-duration="2.0" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><rect x="170" y="300" width="320" height="240" rx="10" fill="#D32F2F"/><rect x="310" y="300" width="40" height="240" fill="#F4EFE8"/>
+      <g id="lid"><rect x="150" y="240" width="360" height="70" rx="10" fill="#B42525"/><rect x="310" y="240" width="40" height="70" fill="#F4EFE8"/></g>
+      <text id="qm" x="330" y="200" text-anchor="middle" font-family="Playfair Display" font-weight="700" font-size="150" fill="#F4EFE8">?</text></svg></div>
+      <div id="b_radar" class="clip scene dark" data-start="10.71" data-duration="1.75" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><g fill="none" stroke="#D32F2F" stroke-width="6"><circle class="ring" cx="330" cy="330" r="120"/><circle class="ring" cx="330" cy="330" r="120"/><circle class="ring" cx="330" cy="330" r="120"/></g>
+      <path d="M330 230 C280 215 230 245 232 290 C205 302 203 352 230 368 C228 410 270 432 305 418 C315 440 345 440 355 418 C390 432 432 410 430 368 C457 352 455 302 428 290 C430 245 380 215 330 230 Z M330 230 V420" fill="#5D6D4E" stroke="#F4EFE8" stroke-width="8"/></svg></div>
+      <div id="b_dots" class="clip scene dark" data-start="12.46" data-duration="1.79" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><path id="tline" d="M40 330 H620" stroke="#B0B0B0" stroke-width="6"/>
+      <circle class="dt" cx="70" cy="330" r="18" fill="#B0B0B0"/><circle class="dt" cx="135" cy="330" r="18" fill="#B0B0B0"/><circle class="dt win" cx="200" cy="330" r="30" fill="#D32F2F"/><circle class="dt win" cx="265" cy="330" r="30" fill="#D32F2F"/><circle class="dt" cx="330" cy="330" r="18" fill="#B0B0B0"/><circle class="dt" cx="395" cy="330" r="18" fill="#B0B0B0"/><circle class="dt" cx="460" cy="330" r="18" fill="#B0B0B0"/><circle class="dt win" cx="525" cy="330" r="30" fill="#D32F2F"/><circle class="dt" cx="590" cy="330" r="18" fill="#B0B0B0"/>
+      <text x="40" y="460" font-family="JetBrains Mono" font-size="30" fill="#B0B0B0">reward?</text></svg></div>
+      <div id="b_heart" class="clip scene dark" data-start="14.26" data-duration="0.71" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><path id="hrt" d="M330 520 C130 380 160 190 270 190 C310 190 330 220 330 240 C330 220 350 190 390 190 C500 190 530 380 330 520 Z" fill="#D32F2F"/></svg></div>
+      <div id="b_chat" class="clip scene dark" data-start="14.96" data-duration="0.73" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><g id="bub"><path d="M120 190 H540 a30 30 0 0 1 30 30 V420 a30 30 0 0 1 -30 30 H240 L160 520 V450 H120 a30 30 0 0 1 -30 -30 V220 a30 30 0 0 1 30 -30 Z" fill="#F4EFE8"/>
+      <rect x="150" y="260" width="300" height="26" rx="13" fill="#B0B0B0"/><rect x="150" y="330" width="220" height="26" rx="13" fill="#B0B0B0"/></g></svg></div>
+      <div id="b_empty" class="clip scene dark" data-start="15.69" data-duration="1.17" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><circle id="ec" cx="330" cy="330" r="180" fill="none" stroke="#B0B0B0" stroke-width="10" stroke-dasharray="30 24"/></svg></div>
+      <div id="b_tug" class="clip scene dark" data-start="16.86" data-duration="3.22" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><rect x="40" y="520" width="580" height="12" rx="6" fill="#3A3C46"/>
+      <g id="lv"><rect x="480" y="300" width="22" height="220" rx="11" fill="#B0B0B0"/><circle cx="491" cy="296" r="30" fill="#D32F2F"/></g>
+      <path id="rope" d="M210 380 Q350 395 488 300" stroke="#F4EFE8" stroke-width="6" fill="none"/>
+      <g id="tp"><g class="" transform="translate(180 490)"><circle cx="0" cy="-70" r="26" fill="#5D6D4E"/><path d="M-18 -46 H18 L26 10 H-26 Z" fill="#5D6D4E"/><rect x="-40" y="10" width="80" height="20" rx="8" fill="#5D6D4E"/></g></g></svg></div>
+      <div id="b_lab" class="clip scene paper" data-start="20.08" data-duration="4.6" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><rect x="140" y="160" width="380" height="380" rx="16" fill="#F4EFE8" stroke="#1A1B22" stroke-width="8"/>
+      <rect x="190" y="210" width="120" height="70" rx="8" fill="#1A1B22"/><text id="cnt" x="250" y="258" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="40" fill="#D32F2F">0</text>
+      <g id="lbar"><rect x="340" y="300" width="140" height="22" rx="8" fill="#1A1B22"/></g><rect x="398" y="322" width="24" height="120" fill="#1A1B22"/>
+      <rect x="200" y="460" width="120" height="50" rx="8" fill="none" stroke="#1A1B22" stroke-width="6"/><text x="410" y="490" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="#1A1B22">LEVER</text><text x="260" y="496" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="28" fill="#1A1B22">FOOD</text><text x="250" y="200" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="28" fill="#1A1B22">PRESSES</text>
+      <circle class="pel" id="pel0" cx="230" cy="330" r="12" fill="#D32F2F"/><circle class="pel" id="pel1" cx="260" cy="330" r="12" fill="#D32F2F"/><circle class="pel" id="pel2" cx="290" cy="330" r="12" fill="#D32F2F"/></svg></div>
+      <div id="b_bars" class="clip scene paper" data-start="24.68" data-duration="2.12" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><path d="M90 560 H570" stroke="#1A1B22" stroke-width="6"/>
+      <rect id="bf" x="140" y="420" width="150" height="140" fill="#9A9488"/><rect id="bv" x="370" y="140" width="150" height="420" fill="#D32F2F"/>
+      <text x="215" y="610" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="#1A1B22">PREDICTABLE</text>
+      <text x="445" y="610" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="#D32F2F">RANDOM</text></svg></div>
+      <div id="b_reach" class="clip scene dark" data-start="26.8" data-duration="3.15" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><rect x="40" y="460" width="580" height="16" rx="8" fill="#3A3C46"/>
+      <g transform="translate(250 400) rotate(90)"><rect x="-60" y="-110" width="120" height="220" rx="20" fill="#F4EFE8"/><rect x="-48" y="-90" width="96" height="174" rx="8" fill="#1A1B22"/></g>
+      <g id="rh" transform="translate(560 300) rotate(-90)"><path d="M-60 -140 h120 v150 a14 14 0 0 1 -14 14 h-6 v40 a12 12 0 0 1 -24 0 v-40 h-8 v50 a12 12 0 0 1 -24 0 v-50 h-8 v44 a12 12 0 0 1 -24 0 v-44 h-4 a14 14 0 0 1 -14 -14 Z" fill="#D32F2F"/></g></svg></div>
+      <div id="b_choice" class="clip scene dark" data-start="29.95" data-duration="2.46" data-track-index="1"><svg class="art" viewBox="0 0 660 660">
+      <g id="chA"><rect x="30" y="180" width="280" height="300" rx="24" fill="#F4EFE8"/><g transform="translate(170 290) scale(0.45)"><rect x="-80" y="-150" width="160" height="300" rx="26" fill="#1A1B22"/></g>
+        <text x="170" y="440" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="#1A1B22">CHECKING</text></g>
+      <g id="chB"><rect x="350" y="180" width="280" height="300" rx="24" fill="#F4EFE8" stroke="#D32F2F" stroke-width="8"/><rect x="480" y="230" width="20" height="130" rx="10" fill="#9A9488"/><circle cx="490" cy="230" r="26" fill="#D32F2F"/>
+        <text x="490" y="440" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="#1A1B22">THE LEVER</text></g></svg></div>
+      <div id="b_puppet2" class="clip scene dark" data-start="32.41" data-duration="0.75" data-track-index="1"><svg class="art" viewBox="0 0 660 660"><g id="p2hand" transform="translate(330 120)"><path d="M-60 -140 h120 v150 a14 14 0 0 1 -14 14 h-6 v40 a12 12 0 0 1 -24 0 v-40 h-8 v50 a12 12 0 0 1 -24 0 v-50 h-8 v44 a12 12 0 0 1 -24 0 v-44 h-4 a14 14 0 0 1 -14 -14 Z" fill="#D32F2F"/></g>
+      <g id="p2str" stroke="#D32F2F" stroke-width="4"><path d="M290 180 L270 420"/><path d="M330 190 L330 400"/><path d="M370 180 L390 420"/></g>
+      <g id="p2ph"><g transform="translate(330 520) scale(0.85)"><rect x="-80" y="-150" width="160" height="300" rx="26" fill="#F4EFE8"/><rect x="-66" y="-122" width="132" height="236" rx="10" fill="#1A1B22"/><rect x="-22" y="128" width="44" height="8" rx="4" fill="#B0B0B0"/></g></g></svg></div>
+      <img id="wm" class="clip" src="assets/logo.svg" alt="The Mind Blueprint logo" data-start="0" data-duration="33.16" data-track-index="2"/>
+      <div id="captions">
+        <div id="cw0" class="clip cap" data-start="0" data-duration="0.531" data-track-index="3" style="color:#F4EFE8">Your</div>
+        <div id="cw1" class="clip cap" data-start="0.531" data-duration="0.676" data-track-index="3" style="color:#F4EFE8">phone</div>
+        <div id="cw3" class="clip cap" data-start="1.207" data-duration="0.45" data-track-index="3" style="color:#F4EFE8">hard</div>
+        <div id="cw5" class="clip cap" data-start="1.657" data-duration="0.225" data-track-index="3" style="color:#F4EFE8">put</div>
+        <div id="cw6" class="clip cap" data-start="1.882" data-duration="0.281" data-track-index="3" style="color:#F4EFE8">down</div>
+        <div id="cw7" class="clip cap" data-start="2.163" data-duration="0.169" data-track-index="3" style="color:#F4EFE8">by</div>
+        <div id="cw8" class="clip cap" data-start="2.332" data-duration="0.713" data-track-index="3" style="color:#F4EFE8">accident</div>
+        <div id="cw10" class="clip cap" data-start="3.361" data-duration="0.943" data-track-index="3" style="color:#F4EFE8">runs</div>
+        <div id="cw14" class="clip cap" data-start="4.304" data-duration="0.61" data-track-index="3" style="color:#F4EFE8">trick</div>
+        <div id="cw17" class="clip cap" data-start="4.914" data-duration="0.278" data-track-index="3" style="color:#D32F2F">slot</div>
+        <div id="cw18" class="clip cap" data-start="5.192" data-duration="0.649" data-track-index="3" style="color:#D32F2F">machine</div>
+        <div id="cw19" class="clip cap" data-start="5.991" data-duration="0.881" data-track-index="3" style="color:#1A1B22">Psychologists</div>
+        <div id="cw20" class="clip cap" data-start="6.872" data-duration="0.503" data-track-index="3" style="color:#1A1B22">call</div>
+        <div id="cw22" class="clip cap" data-start="7.375" data-duration="0.567" data-track-index="3" style="color:#D32F2F">variable</div>
+        <div id="cw23" class="clip cap" data-start="7.942" data-duration="0.716" data-track-index="3" style="color:#D32F2F">rewards</div>
+        <div id="cw26" class="clip cap" data-start="9.168" data-duration="0.515" data-track-index="3" style="color:#F4EFE8">reward</div>
+        <div id="cw28" class="clip cap" data-start="9.683" data-duration="1.029" data-track-index="3" style="color:#D32F2F">unpredictable</div>
+        <div id="cw30" class="clip cap" data-start="10.712" data-duration="0.308" data-track-index="3" style="color:#D32F2F">brain</div>
+        <div id="cw31" class="clip cap" data-start="11.02" data-duration="0.309" data-track-index="3" style="color:#F4EFE8">keeps</div>
+        <div id="cw32" class="clip cap" data-start="11.329" data-duration="0.515" data-track-index="3" style="color:#F4EFE8">checking</div>
+        <div id="cw33" class="clip cap" data-start="11.844" data-duration="0.617" data-track-index="3" style="color:#F4EFE8">because</div>
+        <div id="cw35" class="clip cap" data-start="12.461" data-duration="1.132" data-track-index="3" style="color:#F4EFE8">next</div>
+        <div id="cw40" class="clip cap" data-start="13.593" data-duration="0.206" data-track-index="3" style="color:#F4EFE8">big</div>
+        <div id="cw41" class="clip cap" data-start="13.799" data-duration="0.407" data-track-index="3" style="color:#F4EFE8">one</div>
+        <div id="cw43" class="clip cap" data-start="14.477" data-duration="0.485" data-track-index="3" style="color:#F4EFE8">like</div>
+        <div id="cw45" class="clip cap" data-start="14.962" data-duration="0.728" data-track-index="3" style="color:#F4EFE8">message</div>
+        <div id="cw47" class="clip cap" data-start="15.69" data-duration="1.12" data-track-index="3" style="color:#D32F2F">nothing</div>
+        <div id="cw51" class="clip cap" data-start="17.241" data-duration="0.843" data-track-index="3" style="color:#D32F2F">uncertainty</div>
+        <div id="cw53" class="clip cap" data-start="18.084" data-duration="0.731" data-track-index="3" style="color:#F4EFE8">exactly</div>
+        <div id="cw55" class="clip cap" data-start="18.815" data-duration="0.562" data-track-index="3" style="color:#F4EFE8">keeps</div>
+        <div id="cw57" class="clip cap" data-start="19.377" data-duration="0.656" data-track-index="3" style="color:#D32F2F">pulling</div>
+        <div id="cw59" class="clip cap" data-start="20.363" data-duration="0.48" data-track-index="3" style="color:#1A1B22">classic</div>
+        <div id="cw60" class="clip cap" data-start="20.843" data-duration="0.78" data-track-index="3" style="color:#1A1B22">experiments</div>
+        <div id="cw61" class="clip cap" data-start="21.623" data-duration="0.48" data-track-index="3" style="color:#1A1B22">animals</div>
+        <div id="cw62" class="clip cap" data-start="22.103" data-duration="0.72" data-track-index="3" style="color:#1A1B22">rewarded</div>
+        <div id="cw64" class="clip cap" data-start="22.823" data-duration="0.18" data-track-index="3" style="color:#1A1B22">an</div>
+        <div id="cw65" class="clip cap" data-start="23.003" data-duration="0.841" data-track-index="3" style="color:#1A1B22">unpredictable</div>
+        <div id="cw66" class="clip cap" data-start="23.844" data-duration="0.54" data-track-index="3" style="color:#1A1B22">schedule</div>
+        <div id="cw67" class="clip cap" data-start="24.384" data-duration="0.3" data-track-index="3" style="color:#1A1B22">kept</div>
+        <div id="cw68" class="clip cap" data-start="24.684" data-duration="0.78" data-track-index="3" style="color:#1A1B22">pressing</div>
+        <div id="cw70" class="clip cap" data-start="25.464" data-duration="0.6" data-track-index="3" style="color:#1A1B22">lever</div>
+        <div id="cw72" class="clip cap" data-start="26.064" data-duration="0.69" data-track-index="3" style="color:#D32F2F">longest</div>
+        <div id="cw74" class="clip cap" data-start="27.076" data-duration="0.288" data-track-index="3" style="color:#F4EFE8">next</div>
+        <div id="cw75" class="clip cap" data-start="27.364" data-duration="0.517" data-track-index="3" style="color:#F4EFE8">time</div>
+        <div id="cw77" class="clip cap" data-start="27.881" data-duration="0.862" data-track-index="3" style="color:#F4EFE8">reach</div>
+        <div id="cw80" class="clip cap" data-start="28.743" data-duration="0.403" data-track-index="3" style="color:#F4EFE8">phone</div>
+        <div id="cw81" class="clip cap" data-start="29.146" data-duration="0.23" data-track-index="3" style="color:#F4EFE8">ask</div>
+        <div id="cw82" class="clip cap" data-start="29.376" data-duration="0.862" data-track-index="3" style="color:#F4EFE8">yourself</div>
+        <div id="cw85" class="clip cap" data-start="30.238" data-duration="1.035" data-track-index="3" style="color:#D32F2F">checking</div>
+        <div id="cw89" class="clip cap" data-start="31.273" data-duration="0.69" data-track-index="3" style="color:#D32F2F">pulling</div>
+        <div id="cw91" class="clip cap" data-start="31.963" data-duration="0.552" data-track-index="3" style="color:#D32F2F">lever</div>
+      </div>
+    </div>
+    <audio id="vo_l1" class="clip" src="assets/voice/l1.wav" data-start="0.25" data-duration="2.645" data-track-index="4"></audio>
+    <audio id="vo_l2" class="clip" src="assets/voice/l2.wav" data-start="3.195" data-duration="2.496" data-track-index="4"></audio>
+    <audio id="vo_l3" class="clip" src="assets/voice/l3.wav" data-start="5.991" data-duration="2.517" data-track-index="4"></audio>
+    <audio id="vo_l4" class="clip" src="assets/voice/l4.wav" data-start="8.808" data-duration="5.248" data-track-index="4"></audio>
+    <audio id="vo_l5" class="clip" src="assets/voice/l5.wav" data-start="14.356" data-duration="2.304" data-track-index="4"></audio>
+    <audio id="vo_l6" class="clip" src="assets/voice/l6.wav" data-start="16.96" data-duration="2.923" data-track-index="4"></audio>
+    <audio id="vo_l7" class="clip" src="assets/voice/l7.wav" data-start="20.183" data-duration="6.421" data-track-index="4"></audio>
+    <audio id="vo_l8" class="clip" src="assets/voice/l8.wav" data-start="26.904" data-duration="5.461" data-track-index="4"></audio>
+    <audio id="fx1" class="clip" src="assets/sfx_click.wav" data-start="2.03" data-duration="0.035" data-track-index="7" data-volume="0.35"></audio>
+    <audio id="fx2" class="clip" src="assets/sfx_whoosh.wav" data-start="3.09" data-duration="0.4" data-track-index="8" data-volume="0.35"></audio>
+    <audio id="fx3" class="clip" src="assets/sfx_whoosh.wav" data-start="5.89" data-duration="0.4" data-track-index="6" data-volume="0.35"></audio>
+    <audio id="fx4" class="clip" src="assets/sfx_whoosh.wav" data-start="8.71" data-duration="0.4" data-track-index="7" data-volume="0.35"></audio>
+    <audio id="fx5" class="clip" src="assets/sfx_click.wav" data-start="10.71" data-duration="0.035" data-track-index="8" data-volume="0.35"></audio>
+    <audio id="fx6" class="clip" src="assets/sfx_click.wav" data-start="12.46" data-duration="0.035" data-track-index="6" data-volume="0.35"></audio>
+    <audio id="fx7" class="clip" src="assets/sfx_whoosh.wav" data-start="16.86" data-duration="0.4" data-track-index="7" data-volume="0.35"></audio>
+    <audio id="fx8" class="clip" src="assets/sfx_whoosh.wav" data-start="20.08" data-duration="0.4" data-track-index="8" data-volume="0.35"></audio>
+    <audio id="fx9" class="clip" src="assets/sfx_whoosh.wav" data-start="24.68" data-duration="0.4" data-track-index="6" data-volume="0.35"></audio>
+    <audio id="fx10" class="clip" src="assets/sfx_whoosh.wav" data-start="26.8" data-duration="0.4" data-track-index="7" data-volume="0.35"></audio>
+    <audio id="fx11" class="clip" src="assets/sfx_click.wav" data-start="29.95" data-duration="0.035" data-track-index="8" data-volume="0.35"></audio>
+    <audio id="fx12" class="clip" src="assets/sfx_click.wav" data-start="32.41" data-duration="0.035" data-track-index="6" data-volume="0.35"></audio>
+    <audio id="fx13" class="clip" src="assets/sfx_pop.wav" data-start="14.26" data-duration="0.11" data-track-index="7" data-volume="0.5"></audio>
+    <audio id="fx14" class="clip" src="assets/sfx_pop.wav" data-start="14.96" data-duration="0.11" data-track-index="8" data-volume="0.5"></audio>
+    <audio id="fx15" class="clip" src="assets/sfx_pop.wav" data-start="15.69" data-duration="0.11" data-track-index="6" data-volume="0.5"></audio>
+    <audio id="fx16" class="clip" src="assets/sfx_ding.wav" data-start="6.54" data-duration="0.9" data-track-index="7" data-volume="0.35"></audio>
+    <audio id="fx17" class="clip" src="assets/sfx_snap.wav" data-start="5.89" data-duration="0.12" data-track-index="8" data-volume="0.5"></audio>
+    <audio id="fx18" class="clip" src="assets/sfx_tick.wav" data-start="12.66" data-duration="0.02" data-track-index="6" data-volume="0.4"></audio>
+    <audio id="fx19" class="clip" src="assets/sfx_tick.wav" data-start="12.82" data-duration="0.02" data-track-index="7" data-volume="0.4"></audio>
+    <audio id="fx20" class="clip" src="assets/sfx_tick.wav" data-start="12.98" data-duration="0.02" data-track-index="8" data-volume="0.4"></audio>
+    <audio id="fx21" class="clip" src="assets/sfx_tick.wav" data-start="13.14" data-duration="0.02" data-track-index="6" data-volume="0.4"></audio>
+    <audio id="fx22" class="clip" src="assets/sfx_tick.wav" data-start="13.3" data-duration="0.02" data-track-index="7" data-volume="0.4"></audio>
+    <audio id="fx23" class="clip" src="assets/sfx_tick.wav" data-start="13.46" data-duration="0.02" data-track-index="8" data-volume="0.4"></audio>
+    <audio id="fx24" class="clip" src="assets/sfx_tick.wav" data-start="13.62" data-duration="0.02" data-track-index="6" data-volume="0.4"></audio>
+    <audio id="fx25" class="clip" src="assets/sfx_tick.wav" data-start="13.78" data-duration="0.02" data-track-index="7" data-volume="0.4"></audio>
+    <audio id="fx26" class="clip" src="assets/sfx_tick.wav" data-start="13.94" data-duration="0.02" data-track-index="8" data-volume="0.4"></audio>
+    <audio id="music" class="clip" src="assets/music_drone.wav" data-start="0" data-duration="33.16" data-track-index="5" data-volume="0.3" data-fade-in="0.6" data-fade-out="1.2"></audio>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#p1ph", { rotation: -6, svgOrigin: "330 400" }, { rotation: 6, svgOrigin: "330 400", duration: 0.7, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0);
+      tl.fromTo("#p1hand", { y: 0 }, { y: 16, duration: 0.7, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0);
+      tl.fromTo("#p2ph", { rotation: -6, svgOrigin: "330 400" }, { rotation: 6, svgOrigin: "330 400", duration: 0.7, yoyo: true, repeat: 5, ease: "sine.inOut" }, 32.41);
+      tl.fromTo("#p2hand", { y: 0 }, { y: 16, duration: 0.7, yoyo: true, repeat: 5, ease: "sine.inOut" }, 32.41);
+      tl.fromTo("#bdg", { scale: 0, svgOrigin: "420 170" }, { scale: 1, svgOrigin: "420 170", duration: 0.3, ease: "back.out(3)" }, 2.03);
+      const bd = { v: 1 }; tl.fromTo(bd, { v: 1 }, { v: 99, duration: 1.2, ease: "power2.in", onUpdate: () => { document.getElementById("bdgN").textContent = Math.round(bd.v); } }, 2.13);
+      tl.fromTo(".s1", { y: 0 }, { y: -440, duration: 0.35, repeat: 4, ease: "none" }, 3.09);
+      tl.to(".s1", { y: -330, duration: 0.4, ease: "back.out(2)" }, 4.84);
+      tl.fromTo(".s2", { y: 0 }, { y: -440, duration: 0.35, repeat: 6, ease: "none" }, 3.09);
+      tl.to(".s2", { y: -330, duration: 0.4, ease: "back.out(2)" }, 5.54);
+      tl.fromTo(".s3", { y: 0 }, { y: -440, duration: 0.35, repeat: 8, ease: "none" }, 3.09);
+      tl.to(".s3", { y: -330, duration: 0.4, ease: "back.out(2)" }, 6.24);
+      tl.fromTo("#arm", { scaleY: 1, svgOrigin: "558 400" }, { scaleY: -0.2, svgOrigin: "558 400", duration: 0.25, yoyo: true, repeat: 1, ease: "power2.in" }, 4.61);
+      tl.fromTo("#stamp", { scale: 1.35, rotation: -6, opacity: 0, svgOrigin: "330 330" }, { scale: 1, rotation: -3, opacity: 1, svgOrigin: "330 330", duration: 0.3, ease: "power4.in" }, 5.89);
+      tl.fromTo("#lid", { rotation: -4, svgOrigin: "330 275" }, { rotation: 4, svgOrigin: "330 275", duration: 0.12, yoyo: true, repeat: 9, ease: "sine.inOut" }, 8.71);
+      tl.fromTo("#qm", { y: 0 }, { y: -20, duration: 0.4, yoyo: true, repeat: 3, ease: "sine.inOut" }, 8.71);
+      tl.fromTo(".ring", { scale: 0.8, opacity: 1, svgOrigin: "330 330" }, { scale: 2.4, opacity: 0, svgOrigin: "330 330", duration: 1.1, stagger: 0.35, ease: "power1.out" }, 10.71);
+      tl.fromTo("#tline", { scaleX: 0, svgOrigin: "40 330" }, { scaleX: 1, svgOrigin: "40 330", duration: 0.4 }, 12.46);
+      tl.fromTo(".dt", { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, transformOrigin: "50% 50%", duration: 0.2, stagger: 0.16, ease: "back.out(3)" }, 12.66);
+      tl.fromTo("#hrt", { scale: 0.4, transformOrigin: "50% 50%" }, { scale: 1, transformOrigin: "50% 50%", duration: 0.35, ease: "back.out(2.6)" }, 14.26);
+      tl.fromTo("#bub", { scale: 0.4, transformOrigin: "50% 50%" }, { scale: 1, transformOrigin: "50% 50%", duration: 0.35, ease: "back.out(2.6)" }, 14.96);
+      tl.fromTo("#ec", { scale: 0.4, transformOrigin: "50% 50%" }, { scale: 1, transformOrigin: "50% 50%", duration: 0.35, ease: "back.out(2.6)" }, 15.69);
+      tl.to("#ec", { rotation: 60, transformOrigin: "50% 50%", duration: 1.2, ease: "none" }, 16.04);
+      tl.fromTo("#tp", { rotation: 0, svgOrigin: "180 520" }, { rotation: -10, svgOrigin: "180 520", duration: 0.35, yoyo: true, repeat: 5, ease: "power2.inOut" }, 16.86);
+      tl.fromTo("#lv", { rotation: 0, svgOrigin: "491 520" }, { rotation: -14, svgOrigin: "491 520", duration: 0.35, yoyo: true, repeat: 5, ease: "power2.inOut" }, 16.86);
+      tl.fromTo("#lbar", { y: 0 }, { y: 26, duration: 0.18, yoyo: true, repeat: 11, ease: "power2.in" }, 20.279999999999998);
+      tl.fromTo("#pel0", { y: -40, opacity: 0 }, { y: 130, opacity: 1, duration: 0.35, ease: "bounce.out" }, 20.68);
+      tl.fromTo("#pel1", { y: -40, opacity: 0 }, { y: 130, opacity: 1, duration: 0.35, ease: "bounce.out" }, 21.58);
+      tl.fromTo("#pel2", { y: -40, opacity: 0 }, { y: 130, opacity: 1, duration: 0.35, ease: "bounce.out" }, 21.98);
+      const pr = { v: 0 }; tl.fromTo(pr, { v: 0 }, { v: 312, duration: 4.6, ease: "power1.in", onUpdate: () => { document.getElementById("cnt").textContent = Math.round(pr.v); } }, 20.279999999999998);
+      tl.fromTo("#bf", { scaleY: 0, svgOrigin: "215 560" }, { scaleY: 1, svgOrigin: "215 560", duration: 0.5, ease: "power2.out" }, 24.78);
+      tl.fromTo("#bv", { scaleY: 0, svgOrigin: "445 560" }, { scaleY: 1, svgOrigin: "445 560", duration: 1.4, ease: "power2.out" }, 25.08);
+      tl.fromTo("#rh", { x: 200 }, { x: 0, duration: 1.4, ease: "power2.out" }, 26.8);
+      tl.fromTo("#chA", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3 }, 29.95);
+      tl.fromTo("#chB", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3 }, 31.173);
+      tl.to("#chA", { opacity: 0.35, duration: 0.3 }, 31.273);
+      tl.fromTo("#chB", { scale: 1, svgOrigin: "490 330" }, { scale: 1.08, svgOrigin: "490 330", duration: 0.3, yoyo: true, repeat: 1 }, 31.863);
+      tl.fromTo("#b_puppet .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 0);
+      tl.fromTo("#b_badge .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 2.03);
+      tl.fromTo("#b_slot .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 3.09);
+      tl.fromTo("#b_title .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 5.89);
+      tl.fromTo("#b_box .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 8.71);
+      tl.fromTo("#b_radar .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 10.71);
+      tl.fromTo("#b_dots .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 12.46);
+      tl.fromTo("#b_heart .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 14.26);
+      tl.fromTo("#b_chat .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 14.96);
+      tl.fromTo("#b_empty .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 15.69);
+      tl.fromTo("#b_tug .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 16.86);
+      tl.fromTo("#b_lab .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 20.08);
+      tl.fromTo("#b_bars .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 24.68);
+      tl.fromTo("#b_reach .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 26.8);
+      tl.fromTo("#b_choice .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 29.95);
+      tl.fromTo("#b_puppet2 .art", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power3.out" }, 32.41);
+      tl.fromTo("#cw0", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 0);
+      tl.fromTo("#cw1", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 0.531);
+      tl.fromTo("#cw3", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 1.207);
+      tl.fromTo("#cw5", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 1.657);
+      tl.fromTo("#cw6", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 1.882);
+      tl.fromTo("#cw7", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 2.163);
+      tl.fromTo("#cw8", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 2.332);
+      tl.fromTo("#cw10", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 3.361);
+      tl.fromTo("#cw14", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 4.304);
+      tl.fromTo("#cw17", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 4.914);
+      tl.fromTo("#cw18", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 5.192);
+      tl.fromTo("#cw19", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 5.991);
+      tl.fromTo("#cw20", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 6.872);
+      tl.fromTo("#cw22", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 7.375);
+      tl.fromTo("#cw23", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 7.942);
+      tl.fromTo("#cw26", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 9.168);
+      tl.fromTo("#cw28", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 9.683);
+      tl.fromTo("#cw30", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 10.712);
+      tl.fromTo("#cw31", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 11.02);
+      tl.fromTo("#cw32", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 11.329);
+      tl.fromTo("#cw33", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 11.844);
+      tl.fromTo("#cw35", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 12.461);
+      tl.fromTo("#cw40", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 13.593);
+      tl.fromTo("#cw41", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 13.799);
+      tl.fromTo("#cw43", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 14.477);
+      tl.fromTo("#cw45", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 14.962);
+      tl.fromTo("#cw47", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 15.69);
+      tl.fromTo("#cw51", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 17.241);
+      tl.fromTo("#cw53", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 18.084);
+      tl.fromTo("#cw55", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 18.815);
+      tl.fromTo("#cw57", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 19.377);
+      tl.fromTo("#cw59", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 20.363);
+      tl.fromTo("#cw60", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 20.843);
+      tl.fromTo("#cw61", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 21.623);
+      tl.fromTo("#cw62", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 22.103);
+      tl.fromTo("#cw64", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 22.823);
+      tl.fromTo("#cw65", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 23.003);
+      tl.fromTo("#cw66", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 23.844);
+      tl.fromTo("#cw67", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 24.384);
+      tl.fromTo("#cw68", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 24.684);
+      tl.fromTo("#cw70", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 25.464);
+      tl.fromTo("#cw72", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 26.064);
+      tl.fromTo("#cw74", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 27.076);
+      tl.fromTo("#cw75", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 27.364);
+      tl.fromTo("#cw77", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 27.881);
+      tl.fromTo("#cw80", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 28.743);
+      tl.fromTo("#cw81", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 29.146);
+      tl.fromTo("#cw82", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 29.376);
+      tl.fromTo("#cw85", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 30.238);
+      tl.fromTo("#cw89", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 31.273);
+      tl.fromTo("#cw91", { scale: 0.82 }, { scale: 1, duration: 0.16, ease: "back.out(3)" }, 31.963);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
