@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "D\u00e9j\u00e0 vu isn't a glitch in the matrix."
+    },
+    {
+      "id": "l2",
+      "text": "It might be your brain fact-checking its own memory."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}

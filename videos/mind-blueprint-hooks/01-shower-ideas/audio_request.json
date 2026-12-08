@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "Why do your best ideas show up in the shower?"
+    },
+    {
+      "id": "l2",
+      "text": "It's not luck. Your brain does its best work when you stop trying."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "Learn a new word, then suddenly you see it everywhere?"
+    },
+    {
+      "id": "l2",
+      "text": "It was always there. Your brain just started paying attention."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}

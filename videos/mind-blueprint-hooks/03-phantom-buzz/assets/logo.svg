@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <!-- The Mind Blueprint logo: a brain drawn as a blueprint inside a rounded tile -->
+  <defs>
+    <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" stroke="#5ad1ff" stroke-opacity="0.18" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect x="6" y="6" width="228" height="228" rx="48" fill="#0b1f3f"/>
+  <rect x="6" y="6" width="228" height="228" rx="48" fill="url(#g)"/>
+  <rect x="6" y="6" width="228" height="228" rx="48" stroke="#5ad1ff" stroke-width="8"/>
+  <g stroke="#5ad1ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 58 C96 44 64 56 62 84 C44 90 40 120 56 132 C54 158 80 172 102 162 C108 176 132 176 138 162 C160 172 186 158 184 132 C200 120 196 90 178 84 C176 56 144 44 120 58 Z"/>
+    <path d="M120 58 V168"/>
+    <path d="M84 96 C98 100 102 114 92 124" />
+    <path d="M156 96 C142 100 138 114 148 124" />
+  </g>
+  <!-- measurement ticks: the "blueprint" -->
+  <g stroke="#7dffb2" stroke-width="5" stroke-linecap="round">
+    <path d="M40 196 H200"/><path d="M40 188 V204"/><path d="M200 188 V204"/><path d="M120 190 V202"/>
+  </g>
+  <circle cx="148" cy="124" r="10" fill="#ff5c7a"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "Ever walk into a room and forget why you came in?"
+    },
+    {
+      "id": "l2",
+      "text": "Blame the door. Walking through a doorway can actually reset your memory."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}
