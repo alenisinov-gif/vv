@@ -3,10 +3,6 @@
   "owner": {
     "name": "alenisinov-gif"
   },
-  "metadata": {
-    "description": "Cursor plugins from the vv repository",
-    "version": "0.1.0"
-  },
   "plugins": [
     {
       "name": "plugin-name",
