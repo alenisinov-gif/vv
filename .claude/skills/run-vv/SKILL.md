@@ -19,7 +19,7 @@ The HyperFrames and media-use skills must be installed at `/root/.claude/skills/
 
 ```bash
 D=.claude/skills/run-vv/driver.sh
-P=videos/mind-blueprint-hooks/07-deja-vu     # any project dir
+P=videos/hook-reels/mind-blueprint-hooks/07-deja-vu     # any project dir
 $D tts    $P              # Kokoro af_heart voice -> assets/voice/*.wav + audio_meta.json (~1 min)
 $D build  $P              # regenerate index.html + music from the project's generator
 $D check  $P              # prints "ok: True/False" + non-noise findings
@@ -33,11 +33,11 @@ Order after changing words: `tts`, then `build`, then `check`, then `snap`, then
 A new hook reel, verified end to end (11-contagious-yawn was made this way):
 
 ```bash
-# 1. append an entry (slug, kicker, head, tease, l1, l2, icon SVG) to videos/mind-blueprint-hooks/tools/hooks.json
+# 1. append an entry (slug, kicker, head, tease, l1, l2, icon SVG) to videos/hook-reels/mind-blueprint-hooks/tools/hooks.json
 $D new-hook 11-contagious-yawn
-P=videos/mind-blueprint-hooks/11-contagious-yawn
+P=videos/hook-reels/mind-blueprint-hooks/11-contagious-yawn
 $D tts $P && $D build $P && $D check $P && $D render $P
-cp $P/renders/11-contagious-yawn.mp4 videos/mind-blueprint-hooks/renders/hook-11-contagious-yawn.mp4
+cp $P/renders/11-contagious-yawn.mp4 videos/hook-reels/mind-blueprint-hooks/renders/hook-11-contagious-yawn.mp4
 ```
 
 ## Run (human path)
@@ -46,8 +46,8 @@ cp $P/renders/11-contagious-yawn.mp4 videos/mind-blueprint-hooks/renders/hook-11
 
 ## Gotchas
 
-- Generated files are outputs. Edit the generator (`tools/build.py`, `tools/build_hook.py`, or `videos/mind-blueprint-hooks/tools/build.py` with `hooks.json`), never `index.html`. A rebuild overwrites hand edits.
-- The hook reels share one generator in `videos/mind-blueprint-hooks/tools/`. Each hook folder is its own HyperFrames project, because each needs its own `audio_meta.json`.
+- Generated files are outputs. Edit the generator (`tools/build.py`, `tools/build_hook.py`, or `videos/hook-reels/mind-blueprint-hooks/tools/build.py` with `hooks.json`), never `index.html`. A rebuild overwrites hand edits.
+- The hook reels share one generator in `videos/hook-reels/mind-blueprint-hooks/tools/`. Each hook folder is its own HyperFrames project, because each needs its own `audio_meta.json`.
 - Kokoro returns no word timestamps (`words: []`). Captions and the word-by-word highlight are timed by each word's share of characters, so they can drift slightly from the voice. Sync animations with the `wt(line, word)` helper in `5-shortcuts/tools/build.py`, not with fixed seconds.
 - The audio engine takes `--hyperframes <dir>` (default `.`), not `--project`. The driver runs it inside the project dir.
 - The voice is `af_heart` at speed 1.0 (1.05 for the listicle) with no echo or effects. The user chose it and rejected echo ("Nondreamy eco").

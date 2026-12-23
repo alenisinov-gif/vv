@@ -1,6 +1,6 @@
 """Builds index.html for Episode 3, "Why You Procrastinate" (16:9 long-form, blueprint style)."""
 import sys
-sys.path.insert(0, "../_lib")
+sys.path.insert(0, "../../_lib")
 from bitkit import *
 
 SECTION = {}

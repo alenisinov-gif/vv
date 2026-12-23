@@ -23,12 +23,12 @@ Upload this file to the Claude Project so any chat in it starts with the full pi
   - the setup checklist
 - `out/` holds `avatar-800.png`, `youtube-banner-2560x1440.png` and a preview of the banner's safe area.
 
-### Long-form episodes (ready to post)
+### Long-form episodes (ready to post, `videos/long-videos/`)
 | # | Title | Length | Folder |
 |---|---|---|---|
-| 1 | The 3 A.M. Brain (why worries feel worse at night) | 4:26 | `videos/ep01-3am-brain/` |
-| 2 | The Spotlight Effect (why you think everyone noticed) | 4:11 | `videos/ep02-spotlight-effect/` |
-| 3 | Why You Procrastinate (it's not laziness) | 4:08 | `videos/ep03-procrastination/` |
+| 1 | The 3 A.M. Brain (why worries feel worse at night) | 4:26 | `videos/long-videos/ep01-3am-brain/` |
+| 2 | The Spotlight Effect (why you think everyone noticed) | 4:11 | `videos/long-videos/ep02-spotlight-effect/` |
+| 3 | Why You Procrastinate (it's not laziness) | 4:08 | `videos/long-videos/ep03-procrastination/` |
 
 Each folder has:
 - `tools/script.json`: the narration
@@ -38,7 +38,8 @@ Each folder has:
 
 The MP4s are not in git. They were delivered in chat, so keep them on your computer or Drive.
 
-### Short-form reels (vertical, `videos/`)
+### Short-form reels (vertical, `videos/hook-reels/`)
+Each reel has a `cover.png` (1080×1920) to use as its cover image.
 - **Hook reels:** `mind-blueprint-hooks/01–11`:
   - shower ideas
   - doorway forgetting

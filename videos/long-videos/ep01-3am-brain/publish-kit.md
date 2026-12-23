@@ -46,4 +46,4 @@ Check the chapter times against the final render before posting; they come from 
 Use the template in `brand/channel-setup-kit.md` §5 unchanged.
 
 ## Short (plan: clip from the episode)
-The existing 3am hook reel (`videos/mind-blueprint-hook-3am`) can stand in as the teaser Short. Before posting, check its script against this evidence log too, especially its line "emotional memories get stored stronger".
+The existing 3am hook reel (`videos/hook-reels/mind-blueprint-hook-3am`) can stand in as the teaser Short. Before posting, check its script against this evidence log too, especially its line "emotional memories get stored stronger".

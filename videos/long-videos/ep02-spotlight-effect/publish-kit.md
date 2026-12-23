@@ -43,4 +43,4 @@ Check the chapter times against the final render before posting; they come from 
 Use the template in `brand/channel-setup-kit.md` §5 unchanged.
 
 ## Short
-The existing hook reel `videos/mind-blueprint-hooks/05-spotlight-effect` can be the teaser Short. Checked against this evidence log: its line "They didn't" is stronger than the research (about a quarter of people *did* notice), and "it changes everything" is hype. It's fine as a hook if the caption softens it, e.g. "Fewer people noticed than you think. Full episode on the channel." Re-voicing it to "Far fewer people noticed than you think" would be the cleaner fix.
+The existing hook reel `videos/hook-reels/mind-blueprint-hooks/05-spotlight-effect` can be the teaser Short. Checked against this evidence log: its line "They didn't" is stronger than the research (about a quarter of people *did* notice), and "it changes everything" is hype. It's fine as a hook if the caption softens it, e.g. "Fewer people noticed than you think. Full episode on the channel." Re-voicing it to "Far fewer people noticed than you think" would be the cleaner fix.

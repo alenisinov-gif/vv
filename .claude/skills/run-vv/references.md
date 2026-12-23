@@ -2,20 +2,20 @@
 
 There are three proven styles in this repo. To make another reel, copy the closest project and change its words and generator. Every style uses the `af_heart` voice, the logo at `assets/logo.svg`, and 1080×1920.
 
-## 1. Narrative explainer: `videos/mind-blueprint-hook-3am` (33 s)
+## 1. Narrative explainer: `videos/hook-reels/mind-blueprint-hook-3am` (33 s)
 - Look: navy blueprint grid (`#071226`), cyan lines (`#5ad1ff`), hot pink (`#ff5c7a`) for the problem, mint (`#7dffb2`) for the fix. Montserrat 900 and Space Mono.
 - Structure: 7 scenes, one per voice line: hook question, then the moment, reframe, mechanism diagram, why at night, try this, follow card.
 - Motion: an SVG illustration per scene (bedroom, brain hotspot, shield, star sky, waves), a card shake on the cringe moment, a strike-through, a meter that drains.
 - Sound: dreamy pad (`tools/pad.py`).
 - Generator: `tools/build_hook.py`. Scene markup is hand-written per topic, so a new topic means editing the scene HTML.
 
-## 2. Hook only: `videos/mind-blueprint-hooks/<NN-slug>` (6–9 s)
+## 2. Hook only: `videos/hook-reels/mind-blueprint-hooks/<NN-slug>` (6–9 s)
 - Same palette as style 1. Layout: line icon at the top, mono kicker, a 3–4 line headline with one hot word, then a short mint tease line when the second voice line starts.
 - The headline is on screen at frame 0. There is no payoff; it ends on the tease.
 - Data-driven: add an entry to `tools/hooks.json`, then `driver.sh new-hook <slug>`. This is the cheapest way to make many reels.
 - Topics so far: 01 shower ideas, 02 doorway effect, 03 phantom buzz, 04 earworms, 05 spotlight effect, 06 procrastination, 07 déjà vu, 08 frequency illusion, 09 negativity bias, 10 time flies, 11 contagious yawning.
 
-## 3. Tech-listicle: `videos/mind-blueprint-5-shortcuts` (53 s)
+## 3. Tech-listicle: `videos/hook-reels/mind-blueprint-5-shortcuts` (53 s)
 - Modelled on the reference reel the user shared, a dark "5 free Claude Code plugins" listicle (instagram.com/reel/DgpqZfcg9sH).
 - Look: `#080C14`→`#0D1524` radial background, dot grid, coral glow. Coral `#E07A5F` and peach `#F4A582` accents, teal `#2DD4BF`, red `#F87171`. Inter 800 titles, JetBrains Mono labels.
 - Fixed chrome: logo and "THE MIND BLUEPRINT" top left, `0N / 05` counter top right, caption pill with the spoken word highlighted in peach, 8-segment progress bar.
@@ -26,7 +26,7 @@ There are three proven styles in this repo. To make another reel, copy the close
 ## Analysing a new reference reel
 `mcp__vidIQ__vidiq_watch_shortform_content` with the reel URL and a motion-designer prompt (timeline, layout, palette hex values, type, text animation, SFX, transcript) costs 10 credits. Poll `vidiq_job_poll` until it completes (1–3 min). Write the findings up here as style 4.
 
-## 4. Paper metaphor: `videos/mind-blueprint-phone-lever` (33 s)
+## 4. Paper metaphor: `videos/hook-reels/mind-blueprint-phone-lever` (33 s)
 - Reference: @minddecoded.official0 on TikTok, the account most similar to The Mind Blueprint that vidIQ account and outlier search found (faceless 2D motion-graphic psychology). Its outlier "manipulator vs overthinker" reel got 889K views, about 1,659× its median.
 - Look: dark charcoal `#1A1B22` with a dot grid, alternating with beige paper `#E2DCD5` with vertical grain. Flat paper-cut shapes with a hard drop shadow. Crimson `#D32F2F`, olive `#5D6D4E` for "you", bone `#F4EFE8`.
 - Rhythm: a new visual metaphor every ~1.5 s (16 scenes in 33 s), with a micro punch-in (scale 1.06→1) on every cut.

@@ -1,6 +1,6 @@
 """Renders thumbnail.png (1280x720) with Playwright."""
 import json, pathlib, subprocess
-brain = pathlib.Path("../../brand/src/brain.svg.part").read_text()
+brain = pathlib.Path("../../../brand/src/brain.svg.part").read_text()
 html = f"""<html><body style="margin:0"><div style="width:1280px;height:720px;position:relative;overflow:hidden;font-family:Inter,sans-serif;
  background:#050f22;background-image:linear-gradient(rgba(90,209,255,.10) 2px,transparent 2px),linear-gradient(90deg,rgba(90,209,255,.10) 2px,transparent 2px);background-size:64px 64px">
  <div style="position:absolute;inset:0;background:radial-gradient(circle at 72% 45%,rgba(255,92,122,.28),transparent 45%)"></div>

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Driver for The Mind Blueprint reel projects (HyperFrames). Run from the repo root.
 # Usage: driver.sh <cmd> <project-dir> [args]
-#   new-hook <slug>            scaffold videos/mind-blueprint-hooks/<slug> from its entry in tools/hooks.json
+#   new-hook <slug>            scaffold videos/hook-reels/mind-blueprint-hooks/<slug> from its entry in tools/hooks.json
 #   setup                      install local TTS deps (kokoro-onnx, soundfile)
 #   tts     <proj>             voice lines from <proj>/audio_request.json -> assets/voice, audio_meta.json
 #   build   <proj>             regenerate index.html (+ music) from the project's generator script
@@ -17,7 +17,7 @@ name() { basename "$(cd "$1" && pwd)"; }
 total() { python3 -c "import re,sys;print(re.search(r'data-composition-id=\"main\"[^>]*data-duration=\"([0-9.]+)\"',open(sys.argv[1]).read()).group(1))" "$1/index.html"; }
 case "$cmd" in
   new-hook)
-    H=videos/mind-blueprint-hooks; s="$p"; mkdir -p "$H/$s/assets"
+    H=videos/hook-reels/mind-blueprint-hooks; s="$p"; mkdir -p "$H/$s/assets"
     for f in package.json hyperframes.json CLAUDE.md AGENTS.md; do cp "$H/01-shower-ideas/$f" "$H/$s/"; done; cp "$H/01-shower-ideas/assets/logo.svg" "$H/$s/assets/"
     python3 - "$H" "$s" <<'PY'
 import json, sys

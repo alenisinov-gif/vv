@@ -1,7 +1,7 @@
 """Shared builder for "Bit by Bit" long-form episodes (16:9, blueprint style).
 
 An episode's tools/build.py does:
-    import sys; sys.path.insert(0, "../_lib"); from bitkit import *
+    import sys; sys.path.insert(0, "../../_lib"); from bitkit import *
     ep = Ep(title="...", num=2, hook_end="same", sections={...})
     ep.art["scene"] = "<svg markup>"          # one entry per scene in tools/script.json
     ep.fin(".x", ep.wt("h1", "word"))          # animations, cued to words

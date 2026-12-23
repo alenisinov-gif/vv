@@ -1,6 +1,6 @@
 """Builds index.html for Episode 2, "The Spotlight Effect" (16:9 long-form, blueprint style)."""
 import sys
-sys.path.insert(0, "../_lib")
+sys.path.insert(0, "../../_lib")
 from bitkit import *
 
 SECTION = {}

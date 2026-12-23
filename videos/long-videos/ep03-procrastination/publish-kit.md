@@ -42,4 +42,4 @@ Check the chapter times against the final render before posting; they come from 
 Use the template in `brand/channel-setup-kit.md` §5 unchanged.
 
 ## Short
-The existing hook reel `videos/mind-blueprint-hooks/06-procrastination` can be the teaser Short. Checked against this evidence log: "running away from a bad feeling" matches the mood-regulation account (Sirois & Pychyl 2013), so it's fine to post. Caption suggestion: "It's not laziness. It's avoiding a feeling. Full episode on the channel."
+The existing hook reel `videos/hook-reels/mind-blueprint-hooks/06-procrastination` can be the teaser Short. Checked against this evidence log: "running away from a bad feeling" matches the mood-regulation account (Sirois & Pychyl 2013), so it's fine to post. Caption suggestion: "It's not laziness. It's avoiding a feeling. Full episode on the channel."
