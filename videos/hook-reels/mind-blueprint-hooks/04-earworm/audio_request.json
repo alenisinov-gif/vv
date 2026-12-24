@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "Why can't you get that song out of your head?"
+    },
+    {
+      "id": "l2",
+      "text": "Your brain hates an unfinished loop. And a catchy chorus is the perfect trap."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}

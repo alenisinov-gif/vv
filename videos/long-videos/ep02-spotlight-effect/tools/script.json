@@ -1,0 +1,47 @@
+[
+ {"id":"h1","scene":"trip","text":"You trip on the stairs, in front of a whole crowd of people."},
+ {"id":"h2","scene":"trip","text":"Your face goes hot. For the rest of the day, you're sure everyone saw it."},
+ {"id":"h3","scene":"friend","text":"Later, you bring it up with a friend who was right there. And they have no idea what you're talking about."},
+ {"id":"h4","scene":"same","text":"So who's right? You, or them?"},
+ {"id":"h5","scene":"same","text":"Most of the time, it's them. And psychology has a name for why."},
+ {"id":"h6","scene":"same","text":"Let's break it down, bit by bit."},
+
+ {"id":"a1","scene":"card1","text":"Bit one. You're the center of your own world."},
+ {"id":"a2","scene":"shirt","text":"In the year 2000, Cornell psychologist Thomas Gilovich and his colleagues ran a slightly cruel experiment."},
+ {"id":"a3","scene":"shirt","text":"They asked college students to put on a T-shirt with a big picture of the singer Barry Manilow on it. For those students, at that time, deeply embarrassing."},
+ {"id":"a4","scene":"room","text":"Each student then walked into a room full of other students, stayed for a moment, and left."},
+ {"id":"a5","scene":"guess","text":"Afterwards, they guessed how many people in the room had noticed the shirt. Their guess was about half."},
+ {"id":"a6","scene":"guess","text":"The real number? About a quarter. They overestimated by a factor of two."},
+ {"id":"a7","scene":"anchor","text":"Why the gap? You can't step outside your own head. You know exactly how you look and how you feel, so you assume everyone else can see it too."},
+ {"id":"a8","scene":"anchor","text":"The researchers described it as anchoring on your own experience, and then not adjusting enough for everyone else's."},
+
+ {"id":"b1","scene":"card2","text":"Bit two. People judge you less harshly than you think."},
+ {"id":"b2","scene":"scale","text":"A follow-up study in 2001 looked at mishaps. Failing at a task in front of others, or having an embarrassing story told about you."},
+ {"id":"b3","scene":"scale","text":"Again and again, people expected to be judged more harshly than they actually were."},
+ {"id":"b4","scene":"zoom","text":"Part of the reason is focus. You zoom in on the one mistake. The people watching see the whole picture."},
+ {"id":"b5","scene":"zoom","text":"And most of them are busy worrying about how they're coming across themselves."},
+ {"id":"b6","scene":"liking","text":"There's even a version of this for conversations. In 2018, researchers found that after chatting with a stranger, people underestimated how much the other person liked them."},
+ {"id":"b7","scene":"liking","text":"They called it the liking gap. It showed up in the lab, in college dorms, and at a workshop, and it lasted for months."},
+
+ {"id":"c1","scene":"card3","text":"Bit three. Your nerves are less visible than they feel."},
+ {"id":"c2","scene":"glass","text":"The spotlight effect has a cousin, called the illusion of transparency. It's the feeling that your nervousness is written all over your face."},
+ {"id":"c3","scene":"glass","text":"In studies, people giving a speech believed their anxiety was obvious. The audience mostly couldn't tell."},
+ {"id":"c4","scene":"told","text":"Here's the useful part. In a 2003 study, some speakers were simply told about this illusion before giving a talk."},
+ {"id":"c5","scene":"told","text":"They felt less anxious, they rated their own speech higher, and the people watching rated those speeches better too."},
+ {"id":"c6","scene":"caveat","text":"Most of this research used college students in short lab settings, and the size of the effect varies."},
+ {"id":"c7","scene":"caveat","text":"So it's not that nobody ever notices. It's that fewer people notice, and they judge more gently, than your brain predicts."},
+
+ {"id":"r1","scene":"recap","text":"So. You're the center of your own world, not everyone else's. People judge your slip-ups less harshly than you expect. And your nerves are far less visible than they feel."},
+ {"id":"r2","scene":"lens","text":"The spotlight is real. It just lives inside your own head."},
+
+ {"id":"t1","scene":"try","text":"Here's one thing to try today."},
+ {"id":"t2","scene":"half","text":"The next time you're sure everyone noticed, make a guess. Out of everyone there, how many actually saw it?"},
+ {"id":"t3","scene":"half","text":"Then cut that guess in half. In the T-shirt study, that would have landed almost exactly on the real number."},
+ {"id":"t4","scene":"remind","text":"And before something nerve-racking, like a presentation or a first date, remind yourself: my nerves are less visible than they feel."},
+ {"id":"t5","scene":"remind","text":"In that 2003 study, just knowing that helped."},
+
+ {"id":"o1","scene":"note","text":"One honest note. This channel explains research. It isn't therapy."},
+ {"id":"o2","scene":"note","text":"If fear of being judged is stopping you from going to work, to school, or seeing people, please talk to a doctor or a therapist. Social anxiety is common, and it's very treatable. There are links in the description."},
+ {"id":"o3","scene":"outro","text":"Most people aren't watching your every move. They're too busy wondering whether you're watching theirs."},
+ {"id":"o4","scene":"end","text":"This has been The Mind Blueprint. Sources are in the description. See you in the next one."}
+]

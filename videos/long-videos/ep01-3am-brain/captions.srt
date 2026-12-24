@@ -1,0 +1,180 @@
+1
+00:00:00,400 --> 00:00:02,491
+It's 3 a.m., and you're wide awake.
+
+2
+00:00:02,841 --> 00:00:05,230
+You're replaying something you said four years ago.
+
+3
+00:00:05,580 --> 00:00:09,484
+Your bank account feels like a disaster. Your future feels doomed.
+
+4
+00:00:10,284 --> 00:00:14,167
+Then morning comes. You make a coffee, and somehow, it's all fine again.
+
+5
+00:00:14,967 --> 00:00:17,762
+Same problems. Same you. So what changed?
+
+6
+00:00:18,112 --> 00:00:21,013
+It wasn't the problem. It was the brain looking at it.
+
+7
+00:00:21,363 --> 00:00:23,262
+Let's break it down, bit by bit.
+
+8
+00:00:27,462 --> 00:00:29,659
+Bit one. You were always going to wake up.
+
+9
+00:00:30,459 --> 00:00:34,939
+Sleep isn't one long dive. It runs in cycles of roughly ninety minutes.
+
+10
+00:00:35,289 --> 00:00:39,833
+Between those cycles, most of us surface briefly, around five times a night.
+
+11
+00:00:40,633 --> 00:00:49,188
+We usually don't remember it. A common rule of thumb in sleep research is that you need about five minutes awake before you remember waking up at all.
+
+12
+00:00:49,988 --> 00:00:54,532
+And the later cycles of the night are lighter, with longer stretches of dreaming sleep.
+
+13
+00:00:54,882 --> 00:01:02,455
+So waking up around three or four isn't a sign that something's broken. The real question is what happens in the next few minutes.
+
+14
+00:01:03,255 --> 00:01:06,498
+Bit two. Your alarm is loud, and your editor is tired.
+
+15
+00:01:07,298 --> 00:01:08,855
+Meet two parts of your brain.
+
+16
+00:01:09,205 --> 00:01:13,493
+The amygdala works like an alarm. It flags threats, fast and loud.
+
+17
+00:01:13,843 --> 00:01:22,782
+Parts of the prefrontal cortex work like an editor. They put those alarms in context. Okay, that email was awkward, but it's not a disaster.
+
+18
+00:01:23,582 --> 00:01:31,539
+In a well-known 2007 study, researchers kept people awake for about thirty-five hours, then showed them upsetting images.
+
+19
+00:01:31,889 --> 00:01:39,697
+Their amygdala reacted about sixty percent more strongly than in people who had slept, and it was less connected to that prefrontal editor.
+
+20
+00:01:40,497 --> 00:01:46,086
+That was a full night of lost sleep, not one wake-up at 3 a.m., so don't stretch it too far.
+
+21
+00:01:46,436 --> 00:01:51,705
+But it points in a clear direction. A tired brain turns the alarm up, and the editor down.
+
+22
+00:01:52,505 --> 00:01:59,822
+There's also timing. The middle of the night is when your body clock expects you to be asleep, and alertness hits its lowest point.
+
+23
+00:02:00,622 --> 00:02:09,433
+Some sleep researchers have proposed that being awake after midnight tilts the mind toward negative thoughts. They call it, the mind after midnight.
+
+24
+00:02:09,783 --> 00:02:14,199
+It's a hypothesis, not a settled fact. But it fits what a lot of us feel.
+
+25
+00:02:14,999 --> 00:02:17,751
+Bit three. At 3 a.m., there's nothing to do.
+
+26
+00:02:18,551 --> 00:02:25,484
+During the day, a worry usually comes with an exit. You send the email, you ask a friend, or you just get distracted.
+
+27
+00:02:26,284 --> 00:02:31,681
+At night, it's dark, it's quiet, and you can't act on anything. So the worry has nowhere to go.
+
+28
+00:02:32,481 --> 00:02:40,545
+It loops. Psychologists call this rumination: going over the same problem again and again, without getting closer to a solution.
+
+29
+00:02:40,895 --> 00:02:44,159
+It feels like thinking. But it isn't really problem solving.
+
+30
+00:02:44,959 --> 00:02:48,863
+And then you start worrying about not sleeping, which wakes you up even more.
+
+31
+00:02:49,663 --> 00:02:56,490
+So. You wake up, which is normal. Your alarm is loud, and your editor is tired. And there's nothing to do but loop.
+
+32
+00:02:57,290 --> 00:03:00,725
+The problem didn't get bigger at 3 a.m. The lens did.
+
+33
+00:03:01,525 --> 00:03:03,253
+Here's one thing to try today.
+
+34
+00:03:04,053 --> 00:03:09,024
+Before bed, take five minutes and write a to-do list for the next few days. Be specific.
+
+35
+00:03:09,824 --> 00:03:18,421
+In a 2018 sleep lab study, people who wrote a to-do list before bed fell asleep faster than people who wrote about what they'd already done.
+
+36
+00:03:18,771 --> 00:03:21,864
+And the more specific their list, the faster they fell asleep.
+
+37
+00:03:22,664 --> 00:03:28,851
+It was a small study, fifty-seven young adults, so treat it as a promising idea, not a magic trick.
+
+38
+00:03:29,201 --> 00:03:32,572
+You're giving those open loops somewhere to live that isn't your head.
+
+39
+00:03:33,372 --> 00:03:40,327
+And if you wake up and you're still lying there after what feels like twenty minutes, sleep specialists generally suggest getting up.
+
+40
+00:03:40,677 --> 00:03:45,648
+Go somewhere dim and quiet, do something calm, and go back to bed when you feel sleepy.
+
+41
+00:03:45,998 --> 00:03:50,393
+It's one part of a well-supported approach to insomnia, called CBT-I.
+
+42
+00:03:51,193 --> 00:03:55,758
+One honest note. This channel explains research. It isn't medical advice.
+
+43
+00:03:56,108 --> 00:04:05,431
+If nights like this happen most of the week, or they come with dark or hopeless thoughts, please talk to a doctor or someone you trust. There are links in the description.
+
+44
+00:04:06,231 --> 00:04:15,767
+So next time it's 3 a.m. and everything feels like a disaster, remember: you're looking through a tired lens. Write it down, and deal with it in daylight.
+
+45
+00:04:16,567 --> 00:04:21,623
+This has been The Mind Blueprint. Sources are in the description. See you in the next one.
+

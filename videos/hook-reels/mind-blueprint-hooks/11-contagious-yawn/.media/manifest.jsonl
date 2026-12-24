@@ -1,0 +1,2 @@
+{"id":"voice_001","type":"voice","path":"assets/voice/l1.wav","source":"generated","description":"Why do you yawn when someone else yawns?","duration":1.9,"provenance":{"provider":"kokoro","prompt":"Why do you yawn when someone else yawns?"}}
+{"id":"voice_002","type":"voice","path":"assets/voice/l2.wav","source":"generated","description":"It's not tiredness. It might be your brain syncing with the people around you.","duration":4.2,"provenance":{"provider":"kokoro","prompt":"It's not tiredness. It might be your brain syncing with the people around you."}}

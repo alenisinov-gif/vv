@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "Ever feel your phone buzz, but it didn't?"
+    },
+    {
+      "id": "l2",
+      "text": "You're not alone. Most phone users have felt it. Here's why."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}

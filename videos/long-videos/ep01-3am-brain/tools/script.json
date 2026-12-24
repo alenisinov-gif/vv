@@ -1,0 +1,53 @@
+[
+ {"id":"h1","scene":"night","text":"It's 3 a.m., and you're wide awake."},
+ {"id":"h2","scene":"night","text":"You're replaying something you said four years ago."},
+ {"id":"h3","scene":"night","text":"Your bank account feels like a disaster. Your future feels doomed."},
+ {"id":"h4","scene":"morning","text":"Then morning comes. You make a coffee, and somehow, it's all fine again."},
+ {"id":"h5","scene":"same","text":"Same problems. Same you. So what changed?"},
+ {"id":"h6","scene":"same","text":"It wasn't the problem. It was the brain looking at it."},
+ {"id":"h7","scene":"same","text":"Let's break it down, bit by bit."},
+
+ {"id":"a1","scene":"card1","text":"Bit one. You were always going to wake up."},
+ {"id":"a2","scene":"hypno","text":"Sleep isn't one long dive. It runs in cycles of roughly ninety minutes."},
+ {"id":"a3","scene":"hypno","text":"Between those cycles, most of us surface briefly, around five times a night."},
+ {"id":"a4","scene":"memory","text":"We usually don't remember it. A common rule of thumb in sleep research is that you need about five minutes awake before you remember waking up at all."},
+ {"id":"a5","scene":"hypno2","text":"And the later cycles of the night are lighter, with longer stretches of dreaming sleep."},
+ {"id":"a6","scene":"hypno2","text":"So waking up around three or four isn't a sign that something's broken. The real question is what happens in the next few minutes."},
+
+ {"id":"b1","scene":"card2","text":"Bit two. Your alarm is loud, and your editor is tired."},
+ {"id":"b2","scene":"brain","text":"Meet two parts of your brain."},
+ {"id":"b3","scene":"brain","text":"The amygdala works like an alarm. It flags threats, fast and loud."},
+ {"id":"b4","scene":"brain","text":"Parts of the prefrontal cortex work like an editor. They put those alarms in context. Okay, that email was awkward, but it's not a disaster."},
+ {"id":"b5","scene":"study","text":"In a well-known 2007 study, researchers kept people awake for about thirty-five hours, then showed them upsetting images."},
+ {"id":"b6","scene":"study","text":"Their amygdala reacted about sixty percent more strongly than in people who had slept, and it was less connected to that prefrontal editor."},
+ {"id":"b7","scene":"caveat","text":"That was a full night of lost sleep, not one wake-up at 3 a.m., so don't stretch it too far."},
+ {"id":"b8","scene":"caveat","text":"But it points in a clear direction. A tired brain turns the alarm up, and the editor down."},
+ {"id":"b9","scene":"clock","text":"There's also timing. The middle of the night is when your body clock expects you to be asleep, and alertness hits its lowest point."},
+ {"id":"b10","scene":"midnight","text":"Some sleep researchers have proposed that being awake after midnight tilts the mind toward negative thoughts. They call it, the mind after midnight."},
+ {"id":"b11","scene":"midnight","text":"It's a hypothesis, not a settled fact. But it fits what a lot of us feel."},
+
+ {"id":"c1","scene":"card3","text":"Bit three. At 3 a.m., there's nothing to do."},
+ {"id":"c2","scene":"day","text":"During the day, a worry usually comes with an exit. You send the email, you ask a friend, or you just get distracted."},
+ {"id":"c3","scene":"nightbox","text":"At night, it's dark, it's quiet, and you can't act on anything. So the worry has nowhere to go."},
+ {"id":"c4","scene":"loop","text":"It loops. Psychologists call this rumination: going over the same problem again and again, without getting closer to a solution."},
+ {"id":"c5","scene":"loop","text":"It feels like thinking. But it isn't really problem solving."},
+ {"id":"c6","scene":"loop2","text":"And then you start worrying about not sleeping, which wakes you up even more."},
+
+ {"id":"r1","scene":"recap","text":"So. You wake up, which is normal. Your alarm is loud, and your editor is tired. And there's nothing to do but loop."},
+ {"id":"r2","scene":"lens","text":"The problem didn't get bigger at 3 a.m. The lens did."},
+
+ {"id":"t1","scene":"try","text":"Here's one thing to try today."},
+ {"id":"t2","scene":"todo","text":"Before bed, take five minutes and write a to-do list for the next few days. Be specific."},
+ {"id":"t3","scene":"scullin","text":"In a 2018 sleep lab study, people who wrote a to-do list before bed fell asleep faster than people who wrote about what they'd already done."},
+ {"id":"t4","scene":"scullin","text":"And the more specific their list, the faster they fell asleep."},
+ {"id":"t5","scene":"small","text":"It was a small study, fifty-seven young adults, so treat it as a promising idea, not a magic trick."},
+ {"id":"t6","scene":"small","text":"You're giving those open loops somewhere to live that isn't your head."},
+ {"id":"t7","scene":"getup","text":"And if you wake up and you're still lying there after what feels like twenty minutes, sleep specialists generally suggest getting up."},
+ {"id":"t8","scene":"getup","text":"Go somewhere dim and quiet, do something calm, and go back to bed when you feel sleepy."},
+ {"id":"t9","scene":"getup","text":"It's one part of a well-supported approach to insomnia, called C B T I."},
+
+ {"id":"o1","scene":"note","text":"One honest note. This channel explains research. It isn't medical advice."},
+ {"id":"o2","scene":"note","text":"If nights like this happen most of the week, or they come with dark or hopeless thoughts, please talk to a doctor or someone you trust. There are links in the description."},
+ {"id":"o3","scene":"daylight","text":"So next time it's 3 a.m. and everything feels like a disaster, remember: you're looking through a tired lens. Write it down, and deal with it in daylight."},
+ {"id":"o4","scene":"end","text":"This has been The Mind Blueprint. Sources are in the description. See you in the next one."}
+]

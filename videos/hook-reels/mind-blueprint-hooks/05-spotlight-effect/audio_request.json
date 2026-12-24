@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "You think everyone noticed your mistake."
+    },
+    {
+      "id": "l2",
+      "text": "Far fewer people noticed than you think. Psychologists call it the spotlight effect."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "Why do you yawn when someone else yawns?"
+    },
+    {
+      "id": "l2",
+      "text": "It's not tiredness. It might be your brain syncing with the people around you."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}

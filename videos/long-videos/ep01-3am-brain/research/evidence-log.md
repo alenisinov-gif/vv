@@ -1,0 +1,22 @@
+# Episode 1: "The 3 A.M. Brain", evidence log
+
+Accuracy workflow from `plans/the-mind-blueprint.md`. Sources checked 2026-12-08.
+
+| # | Claim in script (line) | Best source | Who was studied | Causal? | Key limitation | Status |
+|---|---|---|---|---|---|---|
+| 1 | Sleep runs in ~90-min cycles, and REM periods get longer later in the night (a2, a5) | NINDS, *Brain Basics: Understanding Sleep* (ninds.nih.gov); NICHD, *What happens during sleep?* | Consensus summary | n/a, descriptive | Cycle length varies (~70–120 min) by person and night | ✅ Solid. Script says "roughly" |
+| 2 | Healthy adults wake briefly ~5 times a night and usually don't remember it (a3, a4) | Winser, McBean & Montgomery-Downs (2013), *Sleep Medicine* 14(7). PubMed 23746600 | Healthy adults (actigraphy study); the ~5 figure is from their introduction, citing earlier work | n/a | The exact count varies a lot by age and how an "awakening" is defined | ✅ Script says "around five" and "most of us" |
+| 3 | You need ~5 min awake to remember an awakening (a4) | Same paper: "a rule of thumb has arisen… approximately 5 min of continuous wakefulness" | — | n/a | It is a rule of thumb that the paper itself tests, not a fixed law | ✅ Script says "a common rule of thumb" |
+| 4 | Amygdala as an "alarm" and prefrontal cortex as an "editor" (b3, b4) | Standard textbook simplification | — | — | Both regions do much more than this; on screen it's labelled "simplified" | ⚠️ Simplification, flagged on screen |
+| 5 | After ~35 h awake, amygdala reaction to negative images was ~60% higher, with weaker coupling to the medial prefrontal cortex (b5, b6) | Yoo, Gujar, Hu, Jolesz & Walker (2007), *Current Biology* 17(20): R877–8 | Healthy young adults, sleep-deprived vs rested groups (small fMRI study, ~26 people) | Experimental: sleep loss was manipulated | Total sleep deprivation, not a single 3 a.m. awakening; small sample | ✅ Script states the limitation (b7) |
+| 6 | The body clock expects sleep in the middle of the night, and alertness is at its lowest stretch then (b9) | Well-established circadian research. Supporting summary: Tubbs et al. 2022 (below) | — | — | The exact low point varies with chronotype (usually early morning) | ✅ The graphic marks a "stretch", not a precise hour |
+| 7 | "The Mind After Midnight": being awake after midnight may bias the mind toward negative affect (b10, b11) | Tubbs, Fernandez, Grandner, Perlis & Klerman (2022), *Frontiers in Network Physiology* 1: 830338 | Hypothesis and review paper | **Not established** | Proposed hypothesis, not tested as a whole | ✅ Script and stamp both say "HYPOTHESIS" |
+| 8 | Rumination = repetitive, unproductive focus on a problem (c4, c5) | Nolen-Hoeksema, Wisco & Lyubomirsky (2008), "Rethinking Rumination", *Perspectives on Psychological Science* 3(5) | Review | — | Definitions vary | ✅ Plain-language definition |
+| 9 | Worrying about not sleeping raises arousal and keeps you awake (c6) | Harvey (2002), "A cognitive model of insomnia", *Behaviour Research and Therapy* 40(8) | Model and review | Model-level | Model, mostly from insomnia samples | ✅ Stated as common experience, no number given |
+| 10 | Writing a specific to-do list for 5 min before bed → fell asleep faster than writing a done list; more specific = faster (t2–t5) | Scullin, Krueger, Ballard, Pruett & Bliwise (2018), *J. Exp. Psychology: General* 147(1): 139–146. PubMed 29058942 | 57 healthy adults aged 18–30, one night in a sleep lab, randomized | Experimental | Small, single night, young adults only; ~9 min difference | ✅ Script states n = 57 and "promising, not magic" |
+| 11 | If you're still awake after what feels like ~20 min, get up, keep the light dim, do something calm, and return when sleepy; part of CBT-I (t7–t9) | Edinger et al. (2021), AASM clinical practice guideline, *J Clin Sleep Med* 17(2): 255–262 (stimulus control is a conditional recommendation; CBT-I is a strong one) | Systematic review and guideline | — | Aimed at chronic insomnia; "20 min" is an estimate, and clock-watching is discouraged | ✅ Script says "what feels like" and "generally suggest" |
+
+## Checks
+- **Title, thumbnail and Short:** the title asks *why*. The thumbnail makes no number claims. No "science proves" or "the fix".
+- **Not therapy:** the outro note (o1–o2) is on screen; crisis lines go in the pinned comment.
+- **Contested findings avoided:** no ego depletion, no "3 a.m. cortisol spike" claim. Cortisol timing was checked but cut, because sources disagree on the exact low point.

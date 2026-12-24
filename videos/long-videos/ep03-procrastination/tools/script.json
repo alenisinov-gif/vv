@@ -1,0 +1,45 @@
+[
+ {"id":"h1","scene":"task","text":"You have one important thing to do today."},
+ {"id":"h2","scene":"busy","text":"So you clean the kitchen. You reorganize your desk. You watch eleven videos about productivity."},
+ {"id":"h3","scene":"late","text":"At eleven p.m., you finally start. And you feel terrible about yourself."},
+ {"id":"h4","scene":"same","text":"Here's the strange part. You weren't lazy. You were busy all day, just with everything else."},
+ {"id":"h5","scene":"same","text":"So what's really going on? Let's break it down, bit by bit."},
+
+ {"id":"a1","scene":"card1","text":"Bit one. It's a mood problem, not a time problem."},
+ {"id":"a2","scene":"feel","text":"Psychologists Fuschia Sirois and Tim Pychyl describe procrastination as a way of managing feelings."},
+ {"id":"a3","scene":"feel","text":"The task stirs up something unpleasant. Boredom, anxiety, not knowing where to start, or fear of doing it badly."},
+ {"id":"a4","scene":"relief","text":"Putting it off makes that feeling go away. Instantly."},
+ {"id":"a5","scene":"loop","text":"That relief works like a reward. And behavior that gets rewarded tends to get repeated. So next time, you avoid a little faster."},
+ {"id":"a6","scene":"calendar","text":"That's why a better calendar doesn't fix it on its own. The problem was never that you couldn't read a clock."},
+
+ {"id":"b1","scene":"card2","text":"Bit two. Future you pays the bill."},
+ {"id":"b2","scene":"bill","text":"Sirois and Pychyl argue that procrastination puts how you feel right now ahead of what your future self will have to deal with."},
+ {"id":"b3","scene":"tice","text":"In a classic 1997 study, psychologists Dianne Tice and Roy Baumeister followed college students through a semester."},
+ {"id":"b4","scene":"tice","text":"Early on, the procrastinators were actually doing better. Less stress, and fewer symptoms of illness."},
+ {"id":"b5","scene":"tice","text":"But by the end of term, that flipped. They reported more stress and more illness, and overall it cost them more than it saved. Their grades were lower, too."},
+ {"id":"b6","scene":"caveat","text":"That was one group of students, and it shows a pattern, not proof that procrastination caused every problem."},
+ {"id":"b7","scene":"caveat","text":"But the shape is worth remembering. Cheap now, expensive later."},
+
+ {"id":"c1","scene":"card3","text":"Bit three. Guilt makes it worse."},
+ {"id":"c2","scene":"guilt","text":"You'd think beating yourself up would get you moving. Often, it does the opposite."},
+ {"id":"c3","scene":"guilt","text":"A bad feeling about the task is what made you avoid it. Add guilt, and the task now feels even worse."},
+ {"id":"c4","scene":"wohl","text":"In a 2010 study, researchers asked students how much they'd forgiven themselves for procrastinating before a first exam."},
+ {"id":"c5","scene":"wohl","text":"Students who forgave themselves more, procrastinated less before the next exam."},
+ {"id":"c6","scene":"link","text":"It's one study, and it measured forgiveness instead of assigning it, so it's a link, not proof."},
+ {"id":"c7","scene":"link","text":"But it suggests that being kinder to yourself may make it easier to start."},
+
+ {"id":"r1","scene":"recap","text":"So. Procrastination is mostly about avoiding a feeling. The relief comes now, and the bill comes later. And guilt adds to the very feeling you were avoiding."},
+ {"id":"r2","scene":"lens","text":"You're not bad with time. You're trying to feel better, fast."},
+
+ {"id":"t1","scene":"try","text":"Here's one thing to try today."},
+ {"id":"t2","scene":"tiny","text":"Pick the thing you're avoiding, and shrink the first step until it feels almost silly. Not, write the essay. Just, open the document and type the title."},
+ {"id":"t3","scene":"ifthen","text":"Then tie it to a moment, with an if-then plan. If it's nine a.m. and I've made my coffee, then I open the document."},
+ {"id":"t4","scene":"review","text":"Psychologists call these implementation intentions. A large 2006 review of nearly a hundred studies found that if-then plans had a medium to large effect on reaching goals."},
+ {"id":"t5","scene":"review","text":"They're not magic. But starting is usually the hardest part, and this makes starting more automatic."},
+ {"id":"t6","scene":"slip","text":"And when you slip, skip the lecture. Notice the feeling you were avoiding, forgive yourself, and take the next tiny step."},
+
+ {"id":"o1","scene":"note","text":"One honest note. This channel explains research. It isn't therapy."},
+ {"id":"o2","scene":"note","text":"If putting things off comes with constant anxiety, low mood, or attention problems that are hurting your work or your life, it's worth talking to a doctor or a therapist. There are links in the description."},
+ {"id":"o3","scene":"outro","text":"So next time you catch yourself cleaning the kitchen instead of doing the thing, don't call yourself lazy. Ask what feeling you're avoiding, and make the first step tiny."},
+ {"id":"o4","scene":"end","text":"This has been The Mind Blueprint. Sources are in the description. See you in the next one."}
+]

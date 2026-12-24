@@ -1,0 +1,2 @@
+{"id":"voice_001","type":"voice","path":"assets/voice/l1.wav","source":"generated","description":"Ever walk into a room and forget why you came in?","duration":2.8,"provenance":{"provider":"kokoro","prompt":"Ever walk into a room and forget why you came in?"}}
+{"id":"voice_002","type":"voice","path":"assets/voice/l2.wav","source":"generated","description":"Blame the door. Walking through a doorway can actually reset your memory.","duration":4,"provenance":{"provider":"kokoro","prompt":"Blame the door. Walking through a doorway can actually reset your memory."}}

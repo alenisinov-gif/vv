@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "Why does one insult stick more than ten compliments?"
+    },
+    {
+      "id": "l2",
+      "text": "Your brain keeps score unfairly. And it did that to keep you alive."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}

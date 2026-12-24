@@ -1,0 +1,2 @@
+{"id":"voice_001","type":"voice","path":"assets/voice/l1.wav","source":"generated","description":"Déjà vu isn't a glitch in the matrix.","duration":2.4,"provenance":{"provider":"kokoro","prompt":"Déjà vu isn't a glitch in the matrix."}}
+{"id":"voice_002","type":"voice","path":"assets/voice/l2.wav","source":"generated","description":"It might be your brain fact-checking its own memory.","duration":2.5,"provenance":{"provider":"kokoro","prompt":"It might be your brain fact-checking its own memory."}}

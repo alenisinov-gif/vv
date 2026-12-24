@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "l1",
+      "text": "Procrastination isn't laziness."
+    },
+    {
+      "id": "l2",
+      "text": "It's your brain running away from a bad feeling. And there's a way to catch it."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}
