@@ -22,10 +22,10 @@
     {
       "id": "l2",
       "path": "assets/voice/l2.wav",
-      "duration_s": 4.245,
+      "duration_s": 4.885,
       "words": []
     }
   ],
   "sfx": [],
-  "total_duration_s": 6.272
+  "total_duration_s": 6.912
 }

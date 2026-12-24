@@ -39,9 +39,9 @@
   "slug": "05-spotlight-effect",
   "kicker": "The spotlight effect",
   "head": "You think <em>everyone</em> noticed your mistake",
-  "tease": "They didn't.",
+  "tease": "Far fewer did.",
   "l1": "You think everyone noticed your mistake.",
-  "l2": "They didn't. Psychologists have a name for this, and it changes everything.",
+  "l2": "Far fewer people noticed than you think. Psychologists call it the spotlight effect.",
   "icon": "<path class='beamL' d='M140 30 L270 30 L330 250 L80 250 Z' fill='rgba(255,236,150,0.10)' stroke='#ffe896'/><circle cx='205' cy='150' r='26'/><path d='M165 250 q40 -70 80 0'/><circle class='p' cx='60' cy='230' r='14' stroke='#8aa3c7'/><circle class='p' cx='350' cy='230' r='14' stroke='#8aa3c7'/>"
  },
  {

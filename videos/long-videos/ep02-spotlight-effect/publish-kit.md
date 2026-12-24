@@ -1,8 +1,8 @@
 # Episode 2 upload kit
 
-**Title** (pick one; all pass the evidence-log check):
-1. Why You Think Everyone Noticed (They Didn't)
-2. The Spotlight Effect: Why Nobody's Watching as Closely as You Think
+**Title** (recommended: 1):
+1. The Spotlight Effect: Why Nobody's Watching as Closely as You Think
+2. Why You Think Everyone Noticed (Far Fewer Did)
 3. You're Not Under a Spotlight (Psychology Explained)
 
 **Thumbnail:** `thumbnail.png` (1280×720)
@@ -42,5 +42,22 @@ Check the chapter times against the final render before posting; they come from 
 ## Pinned comment
 Use the template in `brand/channel-setup-kit.md` §5 unchanged.
 
-## Short
-The existing hook reel `videos/hook-reels/mind-blueprint-hooks/05-spotlight-effect` can be the teaser Short. Checked against this evidence log: its line "They didn't" is stronger than the research (about a quarter of people *did* notice), and "it changes everything" is hype. It's fine as a hook if the caption softens it, e.g. "Fewer people noticed than you think. Full episode on the channel." Re-voicing it to "Far fewer people noticed than you think" would be the cleaner fix.
+## Short (reel)
+`videos/hook-reels/mind-blueprint-hooks/renders/hook-05-spotlight-effect.mp4`, cover `videos/hook-reels/mind-blueprint-hooks/05-spotlight-effect/cover.png`.
+Re-voiced on 2026-12-24 to "Far fewer people noticed than you think. Psychologists call it the spotlight effect." It now matches the study (people guessed about 46% noticed; about 23% did).
+
+Caption (Instagram / TikTok / YouTube Shorts):
+```
+You think everyone noticed your mistake. Far fewer did. 🔦
+
+In one Cornell study, students wore an embarrassing T-shirt into a room. They guessed about half the room noticed. Only about a quarter did.
+
+Psychologists call it the spotlight effect: you're the center of your own world, so you assume you're the center of everyone else's too.
+
+Full 4-minute explainer on our YouTube channel (link in bio).
+Source: Gilovich, Medvec & Savitsky (2000), Journal of Personality and Social Psychology.
+Education, not therapy.
+
+#psychology #spotlighteffect #socialanxiety #overthinking #mindblueprint
+```
+Shorts title: `Fewer people noticed than you think 🔦 #shorts`

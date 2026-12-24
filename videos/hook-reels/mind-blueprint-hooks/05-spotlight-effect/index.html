@@ -26,36 +26,36 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="7.72" data-width="1080" data-height="1920">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="8.36" data-width="1080" data-height="1920">
       <div id="vignette"></div>
-      <div id="base" class="clip scene" data-start="0" data-duration="7.72" data-track-index="1">
+      <div id="base" class="clip scene" data-start="0" data-duration="8.36" data-track-index="1">
         <svg id="icon" viewBox="0 0 410 280" fill="none" stroke="#5ad1ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path class='beamL' d='M140 30 L270 30 L330 250 L80 250 Z' fill='rgba(255,236,150,0.10)' stroke='#ffe896'/><circle cx='205' cy='150' r='26'/><path d='M165 250 q40 -70 80 0'/><circle class='p' cx='60' cy='230' r='14' stroke='#8aa3c7'/><circle class='p' cx='350' cy='230' r='14' stroke='#8aa3c7'/></svg>
         <div id="kicker" class="center">The spotlight effect</div>
       </div>
       <div id="sA" class="clip scene" data-start="0" data-duration="2.43" data-track-index="2">
         <div id="head" class="center">You think <em>everyone</em> noticed your mistake</div>
       </div>
-      <div id="sB" class="clip scene" data-start="2.43" data-duration="5.29" data-track-index="2">
-        <div id="tease" class="center">They didn't.</div>
+      <div id="sB" class="clip scene" data-start="2.43" data-duration="5.93" data-track-index="2">
+        <div id="tease" class="center">Far fewer did.</div>
       </div>
-      <img id="wm" class="clip" src="assets/logo.svg" alt="" data-start="0" data-duration="7.72" data-track-index="5"/>
+      <img id="wm" class="clip" src="assets/logo.svg" alt="" data-start="0" data-duration="8.36" data-track-index="5"/>
       <div id="captions">
         <div id="cap0" class="clip cap" data-start="0.25" data-duration="1.35" data-track-index="3">You think everyone noticed</div>
         <div id="cap1" class="clip cap" data-start="1.6" data-duration="0.68" data-track-index="3">your mistake.</div>
-        <div id="cap2" class="clip cap" data-start="2.53" data-duration="0.71" data-track-index="3">They didn't.</div>
-        <div id="cap3" class="clip cap" data-start="3.24" data-duration="1.48" data-track-index="3">Psychologists have a name</div>
-        <div id="cap4" class="clip cap" data-start="4.71" data-duration="0.53" data-track-index="3">for this,</div>
-        <div id="cap5" class="clip cap" data-start="5.25" data-duration="1.53" data-track-index="3">and it changes everything.</div>
+        <div id="cap2" class="clip cap" data-start="2.53" data-duration="1.45" data-track-index="3">Far fewer people noticed</div>
+        <div id="cap3" class="clip cap" data-start="3.98" data-duration="0.9" data-track-index="3">than you think.</div>
+        <div id="cap4" class="clip cap" data-start="4.88" data-duration="1.51" data-track-index="3">Psychologists call it the</div>
+        <div id="cap5" class="clip cap" data-start="6.39" data-duration="1.02" data-track-index="3">spotlight effect.</div>
       </div>
     </div>
     <audio id="vo_l1" class="clip" src="assets/voice/l1.wav" data-start="0.25" data-duration="2.03" data-track-index="4"></audio>
-    <audio id="vo_l2" class="clip" src="assets/voice/l2.wav" data-start="2.53" data-duration="4.25" data-track-index="4"></audio>
-    <audio id="music" class="clip" src="assets/music.wav" data-start="0" data-duration="7.72" data-track-index="6" data-volume="0.32" data-fade-in="0.5" data-fade-out="1"></audio>
+    <audio id="vo_l2" class="clip" src="assets/voice/l2.wav" data-start="2.53" data-duration="4.88" data-track-index="4"></audio>
+    <audio id="music" class="clip" src="assets/music.wav" data-start="0" data-duration="8.36" data-track-index="6" data-volume="0.32" data-fade-in="0.5" data-fade-out="1"></audio>
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      tl.fromTo("#icon", { scale: 1.06, y: 0 }, { scale: 1, y: -10, duration: 7.72, ease: "sine.out" }, 0);
-      tl.fromTo("#icon [class]", { opacity: 0.3 }, { opacity: 1, duration: 0.45, stagger: 0.12, yoyo: true, repeat: 8, ease: "sine.inOut" }, 0);
+      tl.fromTo("#icon", { scale: 1.06, y: 0 }, { scale: 1, y: -10, duration: 8.36, ease: "sine.out" }, 0);
+      tl.fromTo("#icon [class]", { opacity: 0.3 }, { opacity: 1, duration: 0.45, stagger: 0.12, yoyo: true, repeat: 9, ease: "sine.inOut" }, 0);
       tl.fromTo("#head", { scale: 1.05 }, { scale: 1, duration: 1.2, ease: "power2.out" }, 0);
       tl.fromTo("#head em", { opacity: 0.6 }, { opacity: 1, duration: 0.3, yoyo: true, repeat: 3 }, 0.3);
       tl.fromTo("#tease", { opacity: 0, y: 40, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, 2.43);
